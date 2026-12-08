@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#31353f","surface-tint":"#4cd7f6","inverse-on-surface":"#2c303a","inverse-primary":"#00687a","primary-fixed":"#acedff","error-container":"#93000a","surface-dim":"#0f131c","secondary-container":"#00a572","on-tertiary-fixed":"#40000d","on-background":"#dfe2ef","on-primary-fixed":"#001f26","on-primary-container":"#00424f","tertiary-container":"#ff7f8b","outline":"#869397","surface-container":"#1c1f29","on-surface":"#dfe2ef","on-primary-fixed-variant":"#004e5c","error":"#ffb4ab","on-error-container":"#ffdad6","surface-container-high":"#262a34","primary":"#4cd7f6","on-secondary-fixed-variant":"#005236","tertiary":"#ffb2b7","surface-bright":"#353943","tertiary-fixed":"#ffdadb","secondary":"#4edea3","on-tertiary-container":"#7d0023","on-primary":"#003640","outline-variant":"#3d494c","on-error":"#690005","inverse-surface":"#dfe2ef","on-tertiary-fixed-variant":"#92002a","on-tertiary":"#67001b","tertiary-fixed-dim":"#ffb2b7","on-secondary-container":"#00311f","surface-container-lowest":"#0a0e17","surface-container-highest":"#31353f","on-secondary-fixed":"#002113","surface-container-low":"#181b25","primary-container":"#06b6d4","secondary-fixed":"#6ffbbe","on-surface-variant":"#bcc9cd","background":"#0f131c","surface":"#0f131c","primary-fixed-dim":"#4cd7f6","secondary-fixed-dim":"#4edea3","on-secondary":"#003824"},borderRadius:{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},spacing:{"space-lg":"1.5rem","gutter":"1.5rem","gutter-mobile":"0.75rem","margin":"2rem","space-sm":"0.5rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem"},fontFamily:{"label-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"body-sm":["Inter"],"body-lg":["Inter"],"label-sm":["Space Grotesk"],"display":["Space Grotesk"],"body-md":["Inter"],"display-mobile":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"]},fontSize:{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"display":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"display-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container"><div class="fixed inset-0 pointer-events-none z-0"><img alt="Atmospheric background backdrop" class="w-full h-full object-cover opacity-25 fixed inset-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="absolute inset-0 bg-surface-dim/80 backdrop-blur-3xl"></div><div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div><div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-secondary/10 blur-[120px] pointer-events-none"></div></div><aside class="fixed left-space-md top-space-md bottom-space-md w-64 z-50 flex flex-col justify-between rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)]"><div class="flex flex-col p-space-md"><div class="flex items-center gap-space-sm px-space-xs pb-space-lg mb-space-xs"><img alt="Abstract high-end dark luxury liquid silk and glass caustic background, deep navy, slate cyan and midnight obsidian atmosphere, soft glowing diffused bokeh reflections, clean smooth gradients suitable for ultra premium translucent frosted glass UI backdrop, no text, no icons, cinematic minimal lighting" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">FraudShield</span><span class="px-1.5 py-0.5 rounded-full bg-primary/15 font-label-sm text-label-sm text-primary">AI</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">v5.4 • Enterprise Telemetry</span></div></div><div class="px-space-xs mb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Core Navigation</span></div><nav class="flex flex-col gap-1.5" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)]"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl transition-all bg-primary-container text-on-primary-container font-headline-sm shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)]" data-path="threat-command-center" href="#"><span class="material-symbols-outlined text-[20px]">security</span><span>Command Center</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="inspection-and-simulation" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Inspection &amp; Sim</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="bulk-settlement-and-audit" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Settlement &amp; Audit</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="model-consensus-and-lab" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>Consensus &amp; Lab</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-and-geolocation" href="#"><span class="material-symbols-outlined text-[20px]">travel_explore</span><span>Geo &amp; Infra Map</span></a></nav></div><div class="flex flex-col p-space-md gap-space-sm"><div class="flex items-center justify-between p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="flex items-center gap-2"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">volume_up</span></button><span class="font-label-sm text-label-sm text-on-surface-variant">KN | HI | EN</span></div><div class="flex items-center gap-1"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">dark_mode</span></button><div class="relative"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">notifications</span></button><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-low"></span></div></div></div><div class="flex items-center gap-space-sm p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-low"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-label-md text-label-md text-on-surface truncate">Analyst-7402</span><span class="font-label-sm text-label-sm text-secondary truncate">CERT-In L4 Clearance</span></div></div></div></aside><div class="pl-[18rem] pr-space-md flex flex-col min-h-screen"><header class="fixed top-space-md left-[18rem] right-space-md h-16 z-40"><div class="h-16 w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/60 backdrop-blur-md"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface">ML Shield Active 99.98%</span><span class="font-label-sm text-label-sm text-on-surface-variant">• NPCI 2.0 &amp; RBI Compliant</span><span class="font-label-sm text-label-sm text-primary">• BLR-04</span></div><div class="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-primary text-[16px]">pin_drop</span><span class="font-label-sm text-label-sm text-on-surface-variant">Karnataka: ಕನ್ನಡ | EN</span></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-secondary text-[16px]">sensors</span><span class="font-label-sm text-label-sm text-on-surface-variant">14:32:08 IST</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-on-surface-variant">DELHI DEF-OPS</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary">18.2ms</span></div><div class="flex items-center gap-2"><button class="px-3 py-1.5 rounded-full bg-surface-bright/40 text-on-surface hover:bg-surface-bright hover:text-on-surface font-label-md text-label-md transition-all flex items-center gap-1.5" type="button"><span class="material-symbols-outlined text-[16px]">sim_card_download</span><span>Export Telemetry</span></button><button class="px-3.5 py-1.5 rounded-full bg-primary/20 text-primary hover:bg-primary/30 hover:text-primary-fixed font-label-md text-label-md transition-all flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.2)]" type="button"><span class="material-symbols-outlined text-[16px]">bolt</span><span>Emergency Sandbox</span></button></div></div></div></header><main class="w-full pt-16 mt-space-md flex-1 relative z-10"><div class="flex flex-col w-full gap-space-lg pb-space-xl">
+<!-- Welcome & Sentry Status Glass Ribbon -->
+<section class="relative rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] overflow-hidden">
+<div class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-primary/10 blur-[80px] pointer-events-none"></div>
+<div class="absolute -left-12 -bottom-12 w-64 h-64 rounded-full bg-secondary/10 blur-[70px] pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm tracking-widest text-primary uppercase">Threat Command Center • Node Sentry-09</span>
+<span class="inline-block w-1 h-1 rounded-full bg-outline"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cluster: BLR-DC-04</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          Welcome back, <span class="text-primary-fixed">Lead Analyst Kulkarni</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-2">
+<span>Sentry Vanguard DEF-OPS Node active.</span>
+<span class="text-outline">•</span>
+<span>Zero critical escapes past heuristic gateway.</span>
+</p>
+</div>
+<!-- Live Engine Badges -->
+<div class="flex flex-wrap items-center gap-3">
+<div class="flex items-center gap-2.5 px-4 py-2 rounded-full bg-surface-container-high/40 backdrop-blur-md">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary tracking-wider">DEFENSE SHIELD ENGAGED</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Consensus: 7/7 ML Engines</span>
+</div>
+</div>
+<div class="flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-variant/30 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary">security_update_good</span>
+<span class="font-label-sm text-label-sm">NPCI Ruleset v14.02 Applied</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Metric Telemetry Cards (4-Column Floating Glass Grid) -->
+<section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Screened Transactions -->
+<div class="group relative rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] hover:bg-surface-container-high/40 transition-all duration-300">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Screened Ingest</span>
+<div class="w-10 h-10 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mb-space-xs">
+<span class="font-display text-display text-on-surface tracking-tight" id="metric-screened">56,962</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 font-label-sm text-label-sm text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>14.2%
+        </span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-2">
+<span class="font-body-sm text-body-sm">Throughput: 1,420 TPS</span>
+<span class="font-label-sm text-label-sm text-primary">UPI + IMPS + AEPS</span>
+</div>
+<div class="w-full h-1 bg-surface-variant/40 rounded-full mt-3 overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 78%;"></div>
+</div>
+</div>
+<!-- Intercepted Frauds -->
+<div class="group relative rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] hover:bg-surface-container-high/40 transition-all duration-300">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Intercepted Threats</span>
+<div class="w-10 h-10 rounded-2xl bg-tertiary-container/20 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[20px]">gshield</span>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mb-space-xs">
+<span class="font-display text-display text-tertiary tracking-tight" id="metric-intercepted">98</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary/15 font-label-sm text-label-sm text-tertiary flex items-center gap-0.5">
+          0.17% Rate
+        </span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-2">
+<span class="font-body-sm text-body-sm">True Positive: 99.82%</span>
+<span class="font-label-sm text-label-sm text-tertiary">0 False Escapes</span>
+</div>
+<div class="w-full h-1 bg-surface-variant/40 rounded-full mt-3 overflow-hidden">
+<div class="h-full bg-tertiary rounded-full transition-all duration-700" style="width: 92%;"></div>
+</div>
+</div>
+<!-- Capital Protected Today -->
+<div class="group relative rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] hover:bg-surface-container-high/40 transition-all duration-300">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Capital Preserved</span>
+<div class="w-10 h-10 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mb-space-xs">
+<span class="font-display text-display text-secondary tracking-tight">₹1.84 Cr</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 font-label-sm text-label-sm text-secondary">
+          Today
+        </span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-2">
+<span class="font-body-sm text-body-sm truncate">Pre-debit hold: ₹1,42,80,000</span>
+<span class="font-label-sm text-label-sm text-secondary">Auto-Frozen</span>
+</div>
+<div class="w-full h-1 bg-surface-variant/40 rounded-full mt-3 overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-700" style="width: 65%;"></div>
+</div>
+</div>
+<!-- Avg Scoring Latency -->
+<div class="group relative rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] hover:bg-surface-container-high/40 transition-all duration-300">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Scoring Latency</span>
+<div class="w-10 h-10 rounded-2xl bg-primary-container/20 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mb-space-xs">
+<span class="font-display text-display text-primary tracking-tight">18.2 ms</span>
+<span class="px-2 py-0.5 rounded-full bg-primary/15 font-label-sm text-label-sm text-primary">
+          P99.9 &lt; 42ms
+        </span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-2">
+<span class="font-body-sm text-body-sm">SLA Limit: 50.0ms</span>
+<span class="font-label-sm text-label-sm text-secondary">Compliant 99.98%</span>
+</div>
+<div class="w-full h-1 bg-surface-variant/40 rounded-full mt-3 overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 36%;"></div>
+</div>
+</div>
+</section>
+<!-- Main Analysis Grid (2 Columns: 60% Left Ingest Table, 40% Right Radar & Graphs) -->
+<section class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Live Ingest Telemetry Stream (7 cols on XL) -->
+<div class="xl:col-span-7 flex flex-col rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] p-space-lg overflow-hidden">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pb-space-md">
+<div class="flex items-center gap-2.5">
+<div class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Live Ingest Telemetry Stream</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Real-time switch intercept via RBI-NPCI Gateway</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high/50 px-2.5 py-1 rounded-full flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Syncing (1.2s)
+          </span>
+<button class="p-1.5 rounded-xl bg-surface-container-high/40 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Pause Stream" type="button">
+<span class="material-symbols-outlined text-[18px]">pause</span>
+</button>
+</div>
+</div>
+<!-- Filter Capsule Pill Row -->
+<div class="flex items-center gap-2 overflow-x-auto pb-space-sm mb-space-sm" id="table-filter-pills">
+<button class="filter-pill active px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-primary-container text-on-primary-container transition-all shadow-[0_0_12px_rgba(6,182,212,0.3)]" type="button">
+          All (56,962)
+        </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-high/40 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" type="button">
+          UPI QR Phish (39)
+        </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-high/40 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" type="button">
+          Midnight Drain (28)
+        </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-high/40 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" type="button">
+          SIM Swap (19)
+        </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-high/40 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" type="button">
+          Micro-ATM (12)
+        </button>
+</div>
+<!-- Live Stream Glass Table -->
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high/30 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="py-3 px-3 rounded-l-xl">Timestamp &amp; Ref</th>
+<th class="py-3 px-3">Routing Route</th>
+<th class="py-3 px-3">Amount</th>
+<th class="py-3 px-3">Risk ML</th>
+<th class="py-3 px-3">Verdict</th>
+<th class="py-3 px-3 text-right rounded-r-xl">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant/20 font-body-sm text-body-sm" id="stream-rows">
+<!-- Row 1: High Critical Block -->
+<tr class="hover:bg-surface-container-high/30 transition-colors group">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">14:32:04.102</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">TXN-490184-IN</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate max-w-[140px]">HDFC_BLR_09</span>
+<span class="text-tertiary text-xs font-mono truncate max-w-[140px]">→ mule_p2p_994@ybl</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-headline-sm text-headline-sm text-tertiary font-medium">₹1,95,000</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<div class="w-7 h-7 rounded-lg bg-tertiary-container/20 text-tertiary flex items-center justify-center font-label-sm text-label-sm font-bold">
+                    96%
+                  </div>
+<span class="font-label-sm text-label-sm text-tertiary hidden sm:inline">Critical</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="px-2.5 py-1 rounded-full bg-error-container/30 text-error font-label-sm text-label-sm uppercase font-semibold tracking-wider">
+                  BLOCKED
+                </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<button class="px-3 py-1 rounded-full bg-surface-bright/40 text-on-surface hover:bg-primary-container hover:text-on-primary-container font-label-sm text-label-sm transition-all" onclick="triggerInspectModal('TXN-490184-IN', '₹1,95,000', 'Mule Farm Hopping', '96%')" type="button">
+                  Inspect
+                </button>
+</td>
+</tr>
+<!-- Row 2: Medium Step-up Auth -->
+<tr class="hover:bg-surface-container-high/30 transition-colors group">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">14:31:59.840</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">TXN-490183-IN</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate max-w-[140px]">ICICI_DEL_02</span>
+<span class="text-on-surface-variant text-xs font-mono truncate max-w-[140px]">→ vendor.pay@paytm</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium">₹48,200</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<div class="w-7 h-7 rounded-lg bg-surface-variant text-primary-fixed flex items-center justify-center font-label-sm text-label-sm font-bold">
+                    68%
+                  </div>
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline">Elevated</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="px-2.5 py-1 rounded-full bg-surface-variant text-primary-fixed font-label-sm text-label-sm uppercase font-semibold tracking-wider">
+                  STEP-UP 2FA
+                </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<button class="px-3 py-1 rounded-full bg-surface-bright/40 text-on-surface hover:bg-primary-container hover:text-on-primary-container font-label-sm text-label-sm transition-all" onclick="triggerInspectModal('TXN-490183-IN', '₹48,200', 'Unrecognized Device Fingerprint', '68%')" type="button">
+                  Inspect
+                </button>
+</td>
+</tr>
+<!-- Row 3: Cleared Normal -->
+<tr class="hover:bg-surface-container-high/30 transition-colors group">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">14:31:58.204</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">TXN-490182-IN</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate max-w-[140px]">SBI_KOL_CORP</span>
+<span class="text-on-surface-variant text-xs font-mono truncate max-w-[140px]">→ electricity_wb@sbi</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium">₹3,450</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<div class="w-7 h-7 rounded-lg bg-secondary/15 text-secondary flex items-center justify-center font-label-sm text-label-sm font-bold">
+                    03%
+                  </div>
+<span class="font-label-sm text-label-sm text-secondary hidden sm:inline">Clean</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm uppercase font-semibold tracking-wider">
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<button class="px-3 py-1 rounded-full bg-surface-bright/40 text-on-surface hover:bg-primary-container hover:text-on-primary-container font-label-sm text-label-sm transition-all" onclick="triggerInspectModal('TXN-490182-IN', '₹3,450', 'Whitelisted Utility Collector', '03%')" type="button">
+                  Inspect
+                </button>
+</td>
+</tr>
+<!-- Row 4: High Fraud Block (SIM SWAP) -->
+<tr class="hover:bg-surface-container-high/30 transition-colors group">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">14:31:54.012</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">TXN-490181-IN</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate max-w-[140px]">AXIS_MUM_RTL</span>
+<span class="text-tertiary text-xs font-mono truncate max-w-[140px]">→ instant_crypto@axis</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-headline-sm text-headline-sm text-tertiary font-medium">₹3,20,000</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<div class="w-7 h-7 rounded-lg bg-tertiary-container/20 text-tertiary flex items-center justify-center font-label-sm text-label-sm font-bold">
+                    99%
+                  </div>
+<span class="font-label-sm text-label-sm text-tertiary hidden sm:inline">Critical</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="px-2.5 py-1 rounded-full bg-error-container/30 text-error font-label-sm text-label-sm uppercase font-semibold tracking-wider">
+                  BLOCKED
+                </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<button class="px-3 py-1 rounded-full bg-surface-bright/40 text-on-surface hover:bg-primary-container hover:text-on-primary-container font-label-sm text-label-sm transition-all" onclick="triggerInspectModal('TXN-490181-IN', '₹3,20,000', 'SIM Swap (Telecom API flagged: Airtel 4h ago)', '99%')" type="button">
+                  Inspect
+                </button>
+</td>
+</tr>
+<!-- Row 5: Cleared Micro Normal -->
+<tr class="hover:bg-surface-container-high/30 transition-colors group">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">14:31:51.691</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">TXN-490180-IN</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate max-w-[140px]">KOTAK_HYD_4</span>
+<span class="text-on-surface-variant text-xs font-mono truncate max-w-[140px]">→ grocer.mart@oksbi</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium">₹620</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<div class="w-7 h-7 rounded-lg bg-secondary/15 text-secondary flex items-center justify-center font-label-sm text-label-sm font-bold">
+                    01%
+                  </div>
+<span class="font-label-sm text-label-sm text-secondary hidden sm:inline">Clean</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm uppercase font-semibold tracking-wider">
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<button class="px-3 py-1 rounded-full bg-surface-bright/40 text-on-surface hover:bg-primary-container hover:text-on-primary-container font-label-sm text-label-sm transition-all" onclick="triggerInspectModal('TXN-490180-IN', '₹620', 'Verified Daily Geo-Pattern', '01%')" type="button">
+                  Inspect
+                </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Real-time Sparkline Banner -->
+<div class="mt-space-md pt-space-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm bg-surface-container-high/20 p-3 rounded-2xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">show_chart</span>
+<span class="font-label-sm text-label-sm text-on-surface">5-Minute Ingest Velocity</span>
+<span class="font-label-sm text-label-sm text-outline">Avg 1,380 TPS</span>
+</div>
+<!-- Inline Micro SVG Sparkline Chart -->
+<div class="w-48 h-8 flex items-center">
+<svg class="w-full h-8 overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 100 24">
+<path class="text-primary" d="M0,18 Q10,12 20,15 T40,6 T60,11 T80,4 T100,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+<path class="text-primary/10" d="M0,18 Q10,12 20,15 T40,6 T60,11 T80,4 T100,10 L100,24 L0,24 Z" fill="currentColor"></path>
+<circle class="fill-primary animate-ping" cx="100" cy="10" r="2.5"></circle>
+<circle class="fill-primary" cx="100" cy="10" r="2"></circle>
+</svg>
+</div>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">done_all</span>Gateway Healthy
+        </span>
+</div>
+</div>
+<!-- Right Column: National Threat Intercept Radar & Activity (5 cols on XL) -->
+<div class="xl:col-span-5 flex flex-col gap-space-md">
+<!-- Translucent Glass Threat Radar -->
+<div class="rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] p-space-lg relative overflow-hidden">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">radar</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">National Threat Radar</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Active Target Banking Hubs (IN-Grid)</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary/20 text-primary font-label-sm text-label-sm">
+            4 Geofences Active
+          </span>
+</div>
+<!-- Radar Canvas Simulation (Clean Vector Circles with Sweep & Target Pins) -->
+<div class="relative w-full h-56 rounded-2xl bg-surface-container-lowest/60 overflow-hidden flex items-center justify-center">
+<!-- Concentric rings -->
+<div class="absolute w-48 h-48 rounded-full border border-primary/20"></div>
+<div class="absolute w-36 h-36 rounded-full border border-primary/15"></div>
+<div class="absolute w-20 h-20 rounded-full border border-primary/25"></div>
+<!-- Grid crosshair axes -->
+<div class="absolute w-full h-[1px] bg-primary/10"></div>
+<div class="absolute h-full w-[1px] bg-primary/10"></div>
+<!-- Rotating Sweep Needle via inline CSS -->
+<div class="absolute w-48 h-48 rounded-full pointer-events-none" style="background: conic-gradient(from 0deg, rgba(76, 215, 246, 0.25) 0deg, rgba(76, 215, 246, 0.0) 60deg, transparent 60deg); animation: spin 4s linear infinite;"></div>
+<style>@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }</style>
+<!-- Interactive Node Target Pins -->
+<!-- Mumbai BKC Hub -->
+<div class="absolute top-1/4 left-1/3 flex flex-col items-center group cursor-pointer" title="MUM-BKC: 41 Threat Attempts Throttled">
+<div class="relative">
+<span class="w-3 h-3 rounded-full bg-tertiary inline-block animate-ping absolute"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary inline-block relative"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 bg-surface-dim/80 px-1.5 py-0.5 rounded backdrop-blur">MUM-BKC (41)</span>
+</div>
+<!-- Bengaluru E-City Hub -->
+<div class="absolute bottom-1/4 right-1/3 flex flex-col items-center group cursor-pointer" title="BLR-ELC: 29 Scanned &amp; Secured">
+<div class="relative">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary inline-block"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 bg-surface-dim/80 px-1.5 py-0.5 rounded backdrop-blur">BLR-ELC (29)</span>
+</div>
+<!-- Delhi NCR Hub -->
+<div class="absolute top-1/6 right-1/4 flex flex-col items-center group cursor-pointer" title="DEL-NCR: 18 Blocked">
+<div class="relative">
+<span class="w-2.5 h-2.5 rounded-full bg-primary inline-block"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 bg-surface-dim/80 px-1.5 py-0.5 rounded backdrop-blur">DEL-NCR (18)</span>
+</div>
+<!-- Hyderabad HITEC Hub -->
+<div class="absolute bottom-1/3 left-1/4 flex flex-col items-center group cursor-pointer" title="HYD-CYBER: 10 Flagged">
+<div class="relative">
+<span class="w-2 h-2 rounded-full bg-primary-fixed inline-block"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 bg-surface-dim/80 px-1.5 py-0.5 rounded backdrop-blur">HYD (10)</span>
+</div>
+</div>
+<!-- Telemetry Summary below radar -->
+<div class="grid grid-cols-2 gap-2 mt-3 pt-2 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-tertiary text-[14px]">warning</span>
+<span>Target Intensity: High (MUM)</span>
+</div>
+<div class="flex items-center gap-1.5 justify-end">
+<span class="material-symbols-outlined text-secondary text-[14px]">cell_tower</span>
+<span>Tower Triangulation: Active</span>
+</div>
+</div>
+</div>
+<!-- Active Threat Vectors Breakdown (24h Progress Bars) -->
+<div class="rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] p-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Top Intercept Vectors (24h)</h3>
+<span class="font-label-sm text-label-sm text-outline">Weight Normalized</span>
+</div>
+<div class="flex flex-col gap-3.5">
+<!-- Vector 1: WhatsApp Refund QR Phishing -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[14px]">qr_code_scanner</span>
+                WhatsApp Refund QR Phishing
+              </span>
+<span class="text-primary font-semibold">42% (41 hits)</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-variant/40 overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 42%;"></div>
+</div>
+</div>
+<!-- Vector 2: Midnight SIM-Swap IMPS Hijack -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-tertiary text-[14px]">sim_card_alert</span>
+                Midnight SIM-Swap IMPS Hijack
+              </span>
+<span class="text-tertiary font-semibold">28% (27 hits)</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-variant/40 overflow-hidden">
+<div class="h-full bg-tertiary rounded-full transition-all duration-700" style="width: 28%;"></div>
+</div>
+</div>
+<!-- Vector 3: Offshore PoS Card Cloning -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[14px]">credit_card_off</span>
+                Offshore PoS Card Cloning
+              </span>
+<span class="text-secondary font-semibold">19% (19 hits)</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-variant/40 overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-700" style="width: 19%;"></div>
+</div>
+</div>
+<!-- Vector 4: Malicious APK Overlay -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-on-surface-variant text-[14px]">android</span>
+                Malicious APK Overlay
+              </span>
+<span class="text-on-surface-variant font-semibold">11% (11 hits)</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-variant/40 overflow-hidden">
+<div class="h-full bg-surface-bright rounded-full transition-all duration-700" style="width: 11%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mule Account Network Cluster Card -->
+<div class="rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] p-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[18px]">hub</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Mule Network Graph #ML-881</h4>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary/15 text-tertiary font-label-sm text-label-sm">4 Nodes Linked</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Rapid multi-hop distribution pattern discovered via graph heuristics across 3 commercial banks.</p>
+<div class="grid grid-cols-4 gap-2 items-center text-center">
+<div class="p-2 rounded-xl bg-surface-container-high/40 flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-outline">INGRESS</span>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 truncate w-full">SBI_9011</span>
+<span class="text-[10px] text-tertiary mt-0.5">₹2.45L</span>
+</div>
+<div class="p-2 rounded-xl bg-surface-container-high/40 flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-outline">SPLITTER</span>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 truncate w-full">HDFC_Mule</span>
+<span class="text-[10px] text-primary mt-0.5">3 paths</span>
+</div>
+<div class="p-2 rounded-xl bg-surface-container-high/40 flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-outline">LAYER 2</span>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 truncate w-full">Paytm_PPB</span>
+<span class="text-[10px] text-secondary mt-0.5">Frozen</span>
+</div>
+<div class="p-2 rounded-xl bg-surface-container-high/40 flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-outline">OFFRAMP</span>
+<span class="font-label-sm text-label-sm text-tertiary mt-1 truncate w-full">Crypto P2P</span>
+<span class="text-[10px] text-error mt-0.5 font-bold">BLOCKED</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Critical Intercept Alert Banner (Floating Bottom Glass Card) -->
+<section class="rounded-3xl bg-surface-container-low/40 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] p-space-lg relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 w-48 h-48 rounded-full bg-tertiary/10 blur-[60px] pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md relative z-10">
+<div class="flex items-start sm:items-center gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-tertiary-container/30 text-tertiary flex items-center justify-center shrink-0 shadow-[0_0_20px_rgba(244,63,94,0.25)]">
+<span class="material-symbols-outlined text-[24px]">crisis_alert</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary font-bold">CRITICAL INTERCEPT #INC-2025-0814</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container/40 text-on-error-container font-label-sm text-label-sm">High Priority</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">
+            ₹2,45,000 Midnight IMPS drain prevented across 3 hops
+          </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex flex-wrap items-center gap-2 mt-1">
+<span>Origin IP: <strong class="text-on-surface font-mono">185.220.101.44 (Tor Exit Node)</strong></span>
+<span class="text-outline">•</span>
+<span>Target account: HDFC Savings #****9812</span>
+<span class="text-outline">•</span>
+<span class="text-secondary font-medium">Interception Speed: 14.8ms</span>
+</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2 shrink-0">
+<button class="px-4 py-2.5 rounded-full bg-surface-bright/40 text-on-surface hover:bg-surface-bright font-label-md text-label-md transition-all flex items-center gap-2" onclick="alert('Opening SHAP Explainability Waterfall Analysis for #INC-2025-0814...')" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">account_tree</span>
+<span>Inspect SHAP Waterfall</span>
+</button>
+<button class="px-4 py-2.5 rounded-full bg-tertiary-container/30 text-tertiary hover:bg-tertiary-container/40 font-label-md text-label-md transition-all flex items-center gap-2 shadow-[0_0_15px_rgba(244,63,94,0.3)]" onclick="alert('Docket generated: National Cyber Fraud Portal (1930) dispatch triggered.')" type="button">
+<span class="material-symbols-outlined text-[16px]">local_police</span>
+<span>Generate 1930 Police Docket</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Inspection Modal Drawer for Analyst Drill-down -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-surface-dim/80 backdrop-blur-xl hidden" id="telemetry-inspect-modal">
+<div class="relative w-full max-w-lg rounded-3xl bg-surface-container-low/90 backdrop-blur-2xl p-space-xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.7)] mx-4">
+<div class="flex items-center justify-between pb-space-md border-b border-surface-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">troubleshoot</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Heuristic Transaction Drilldown</h3>
+</div>
+<button class="p-1 rounded-lg text-on-surface-variant hover:text-on-surface" onclick="closeInspectModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="py-space-md flex flex-col gap-3 font-body-sm text-body-sm">
+<div class="flex justify-between py-1 border-b border-surface-variant/20">
+<span class="text-on-surface-variant">Reference ID</span>
+<span class="font-mono text-primary font-medium" id="modal-ref">TXN-000000</span>
+</div>
+<div class="flex justify-between py-1 border-b border-surface-variant/20">
+<span class="text-on-surface-variant">Intercept Amount</span>
+<span class="text-on-surface font-semibold" id="modal-amount">₹0.00</span>
+</div>
+<div class="flex justify-between py-1 border-b border-surface-variant/20">
+<span class="text-on-surface-variant">ML Risk Probability</span>
+<span class="text-tertiary font-bold" id="modal-risk">0%</span>
+</div>
+<div class="flex justify-between py-1 border-b border-surface-variant/20">
+<span class="text-on-surface-variant">Triggered Pattern</span>
+<span class="text-on-surface font-medium" id="modal-pattern">None</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-on-surface-variant">Switch Compliance</span>
+<span class="text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> NPCI Directive 24-B
+          </span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-2 pt-space-sm">
+<button class="px-4 py-2 rounded-full bg-surface-variant text-on-surface font-label-md text-label-md" onclick="closeInspectModal()" type="button">
+          Dismiss
+        </button>
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md shadow-[0_0_12px_rgba(6,182,212,0.3)]" onclick="alert('Transaction flagged for deeper forensic sandbox isolation.'); closeInspectModal();" type="button">
+          Isolate Account
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline Interaction Behavior -->
+<script>
+  function triggerInspectModal(ref, amount, pattern, risk) {
+    document.getElementById('modal-ref').innerText = ref;
+    document.getElementById('modal-amount').innerText = amount;
+    document.getElementById('modal-pattern').innerText = pattern;
+    document.getElementById('modal-risk').innerText = risk;
+    document.getElementById('telemetry-inspect-modal').classList.remove('hidden');
+  }
+
+  function closeInspectModal() {
+    document.getElementById('telemetry-inspect-modal').classList.add('hidden');
+  }
+
+  // Filter Pill active toggle
+  const filterPills = document.querySelectorAll('.filter-pill');
+  filterPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      filterPills.forEach(p => {
+        p.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-[0_0_12px_rgba(6,182,212,0.3)]');
+        p.classList.add('bg-surface-container-high/40', 'text-on-surface-variant');
+      });
+      pill.classList.remove('bg-surface-container-high/40', 'text-on-surface-variant');
+      pill.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-[0_0_12px_rgba(6,182,212,0.3)]');
+    });
+  });
+
+  // Simulated live ticker for counter
+  let screenedCount = 56962;
+  setInterval(() => {
+    screenedCount += Math.floor(Math.random() * 4) + 1;
+    const el = document.getElementById('metric-screened');
+    if (el) el.innerText = screenedCount.toLocaleString('en-IN');
+  }, 2200);
+</script></main><footer class="w-full py-space-md relative z-10"><div class="w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg py-3 flex flex-wrap items-center justify-between gap-space-sm"><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant">National Cyber Fraud Helpline: <strong class="text-primary font-semibold">1930</strong> (Integrated API Auto-Dispatch)</span><span class="hidden md:inline font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified_user</span>CERT-In Certified Shield</span></div><div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[14px]">lock</span>256-bit Post-Quantum End-to-End Encryption</span><span>© 2025 FraudShield AI • Gov/Fintech Ops</span></div></div></footer></div></body></html>

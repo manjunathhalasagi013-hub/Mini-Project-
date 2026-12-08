@@ -1,0 +1,56 @@
+# ==============================================================================
+# FraudShield AI – Git Ignore Configuration
+# ==============================================================================
+
+# 1. Virtual Environment (Local to each machine)
+.venv/
+venv/
+env/
+ENV/
+
+# 2. Python Cache & Compiled Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# 3. Large Dataset (Exceeds GitHub 100 MB limit - 143.84 MB)
+# Teammates must download CreditCard.csv from Kaggle:
+# https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+05_Common_Project_Resources/Datasets/CreditCard.csv
+
+# 4. Environment Variables & Credentials
+.env
+.env.local
+.env.*.local
+*.env
+**/.env
+**/.env.local
+!*.env.example
+!**/.env.example
+
+# 5. Node / Frontend Dependencies & Builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+.vite/
+**/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 6. OS and IDE Temporary Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# 7. Notebook & Testing Artifacts
+.ipynb_checkpoints/
+.pytest_cache/
+

@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#31353f","surface-tint":"#4cd7f6","inverse-on-surface":"#2c303a","inverse-primary":"#00687a","primary-fixed":"#acedff","error-container":"#93000a","surface-dim":"#0f131c","secondary-container":"#00a572","on-tertiary-fixed":"#40000d","on-background":"#dfe2ef","on-primary-fixed":"#001f26","on-primary-container":"#00424f","tertiary-container":"#ff7f8b","outline":"#869397","surface-container":"#1c1f29","on-surface":"#dfe2ef","on-primary-fixed-variant":"#004e5c","error":"#ffb4ab","on-error-container":"#ffdad6","surface-container-high":"#262a34","primary":"#4cd7f6","on-secondary-fixed-variant":"#005236","tertiary":"#ffb2b7","surface-bright":"#353943","tertiary-fixed":"#ffdadb","secondary":"#4edea3","on-tertiary-container":"#7d0023","on-primary":"#003640","outline-variant":"#3d494c","on-error":"#690005","inverse-surface":"#dfe2ef","on-tertiary-fixed-variant":"#92002a","on-tertiary":"#67001b","tertiary-fixed-dim":"#ffb2b7","on-secondary-container":"#00311f","surface-container-lowest":"#0a0e17","surface-container-highest":"#31353f","on-secondary-fixed":"#002113","surface-container-low":"#181b25","primary-container":"#06b6d4","secondary-fixed":"#6ffbbe","on-surface-variant":"#bcc9cd","background":"#0f131c","surface":"#0f131c","primary-fixed-dim":"#4cd7f6","secondary-fixed-dim":"#4edea3","on-secondary":"#003824"},borderRadius:{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},spacing:{"space-lg":"1.5rem","gutter":"1.5rem","gutter-mobile":"0.75rem","margin":"2rem","space-sm":"0.5rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem"},fontFamily:{"label-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"body-sm":["Inter"],"body-lg":["Inter"],"label-sm":["Space Grotesk"],"display":["Space Grotesk"],"body-md":["Inter"],"display-mobile":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"]},fontSize:{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"display":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"display-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container"><div class="fixed inset-0 pointer-events-none z-0"><img alt="Atmospheric background backdrop" class="w-full h-full object-cover opacity-25 fixed inset-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="absolute inset-0 bg-surface-dim/80 backdrop-blur-3xl"></div><div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div><div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-secondary/10 blur-[120px] pointer-events-none"></div></div><aside class="fixed left-space-md top-space-md bottom-space-md w-64 z-50 flex flex-col justify-between rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)]"><div class="flex flex-col p-space-md"><div class="flex items-center gap-space-sm px-space-xs pb-space-lg mb-space-xs"><img alt="Abstract high-end dark luxury liquid silk and glass caustic background, deep navy, slate cyan and midnight obsidian atmosphere, soft glowing diffused bokeh reflections, clean smooth gradients suitable for ultra premium translucent frosted glass UI backdrop, no text, no icons, cinematic minimal lighting" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">FraudShield</span><span class="px-1.5 py-0.5 rounded-full bg-primary/15 font-label-sm text-label-sm text-primary">AI</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">v5.4 • Enterprise Telemetry</span></div></div><div class="px-space-xs mb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Core Navigation</span></div><nav class="flex flex-col gap-1.5" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)]"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="threat-command-center" href="#"><span class="material-symbols-outlined text-[20px]">security</span><span>Command Center</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="inspection-and-simulation" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Inspection &amp; Sim</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="bulk-settlement-and-audit" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Settlement &amp; Audit</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="model-consensus-and-lab" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>Consensus &amp; Lab</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-and-geolocation" href="#"><span class="material-symbols-outlined text-[20px]">travel_explore</span><span>Geo &amp; Infra Map</span></a></nav></div><div class="flex flex-col p-space-md gap-space-sm"><div class="flex items-center justify-between p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="flex items-center gap-2"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">volume_up</span></button><span class="font-label-sm text-label-sm text-on-surface-variant">KN | HI | EN</span></div><div class="flex items-center gap-1"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">dark_mode</span></button><div class="relative"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">notifications</span></button><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-low"></span></div></div></div><div class="flex items-center gap-space-sm p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-low"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-label-md text-label-md text-on-surface truncate">Analyst-7402</span><span class="font-label-sm text-label-sm text-secondary truncate">CERT-In L4 Clearance</span></div></div></div></aside><div class="pl-[18rem] pr-space-md flex flex-col min-h-screen"><header class="fixed top-space-md left-[18rem] right-space-md h-16 z-40"><div class="h-16 w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/60 backdrop-blur-md"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface">ML Shield Active 99.98%</span><span class="font-label-sm text-label-sm text-on-surface-variant">• NPCI 2.0 &amp; RBI Compliant</span><span class="font-label-sm text-label-sm text-primary">• BLR-04</span></div><div class="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-primary text-[16px]">pin_drop</span><span class="font-label-sm text-label-sm text-on-surface-variant">Karnataka: ಕನ್ನಡ | EN</span></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-secondary text-[16px]">sensors</span><span class="font-label-sm text-label-sm text-on-surface-variant">14:32:08 IST</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-on-surface-variant">DELHI DEF-OPS</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary">18.2ms</span></div><div class="flex items-center gap-2"><button class="px-3 py-1.5 rounded-full bg-surface-bright/40 text-on-surface hover:bg-surface-bright hover:text-on-surface font-label-md text-label-md transition-all flex items-center gap-1.5" type="button"><span class="material-symbols-outlined text-[16px]">sim_card_download</span><span>Export Telemetry</span></button><button class="px-3.5 py-1.5 rounded-full bg-primary/20 text-primary hover:bg-primary/30 hover:text-primary-fixed font-label-md text-label-md transition-all flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.2)]" type="button"><span class="material-symbols-outlined text-[16px]">bolt</span><span>Emergency Sandbox</span></button></div></div></div></header><main class="w-full pt-16 mt-space-md flex-1 relative z-10"><div class="flex flex-col w-full gap-space-lg pb-space-xl">
+<!-- System Protocol Meta Header -->
+<section class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md p-space-lg rounded-2xl bg-surface-container-low/40 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] relative overflow-hidden">
+<div class="absolute -right-24 -top-24 w-80 h-80 rounded-full bg-primary/10 blur-[100px] pointer-events-none"></div>
+<div class="flex flex-col gap-2 relative z-10">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm tracking-wider uppercase">DEF-CORE://SUBSYSTEM_CONFIG_05</span>
+<span class="text-outline-variant font-label-sm text-label-sm">•</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm tracking-wide">REGIONAL TOPOLOGY &amp; LOCALIZATION PROTOCOLS</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Regional Threat Geolocation &amp; Architecture Telemetry</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Live cluster infrastructure, localized linguistic dispatch models, and sovereign fraud topology verification.</p>
+</div>
+<!-- Telemetry Badges & Status Pills -->
+<div class="flex flex-wrap items-center gap-space-sm relative z-10">
+<div class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface-container-high/50 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Sync Cycle</span>
+<span class="font-label-md text-label-md text-secondary">0.04ms</span>
+</div>
+</div>
+<div class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface-container-high/50 backdrop-blur-md">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Cipher Stack</span>
+<span class="font-label-md text-label-md text-primary">AES-GCM-256</span>
+</div>
+</div>
+<div class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-secondary-container/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-secondary text-[18px]">policy</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim leading-none">Sovereign Clearance</span>
+<span class="font-label-md text-label-md text-secondary">Stage 4 Granted</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Detected Regional Geolocation HUD -->
+<section class="p-space-lg rounded-2xl bg-surface-container-low/50 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] flex flex-col gap-space-md relative overflow-hidden">
+<div class="absolute -left-20 -bottom-20 w-72 h-72 rounded-full bg-secondary/10 blur-[90px] pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary/15 flex items-center justify-center text-primary mt-1">
+<span class="material-symbols-outlined text-[24px]">location_on</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Detected Regional Node</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm">Live Routing</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">
+            Bengaluru, Karnataka
+            <span class="font-body-md text-body-md text-on-surface-variant ml-2 font-normal">(Lat: 12.9716° N, Lon: 77.5946° E - IN-KA-BLR-METRO-ZONE-SOUTH)</span>
+</h2>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<button class="px-4 py-2 rounded-full bg-primary/15 hover:bg-primary/25 text-primary font-label-md text-label-md transition-all flex items-center gap-1.5 shadow-[0_0_15px_-3px_rgba(6,182,212,0.3)]" id="btn-detect-gps" type="button">
+<span class="material-symbols-outlined text-[16px] animate-spin-slow">my_location</span>
+<span>Re-detect Geolocation (HTML5 IP-GPS)</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-bright/50 hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-all flex items-center gap-1.5" id="btn-sim-mumbai" type="button">
+<span class="material-symbols-outlined text-[16px]">shuffle</span>
+<span>Simulate Mumbai Node (TEST_ROUTE)</span>
+</button>
+</div>
+</div>
+<!-- Interactive Map & Region Meta Split -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md mt-space-xs">
+<!-- Embedded Visual Node Map -->
+<div class="xl:col-span-8 flex flex-col gap-space-sm">
+<div class="w-full h-72 rounded-xl bg-cover bg-center relative overflow-hidden shadow-inner flex flex-col justify-between p-space-md" data-alt="Satellite map perspective over Bengaluru Karnataka urban tech corridor with illuminated teal network nodes, glowing dark cyber routing vectors, midnight obsidian atmospheric tint, futuristic fintech surveillance grid overlays." data-location="Bengaluru, Karnataka, India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDh7AdGaYW0of6g5XDDJBsb7o6BZmKN23lmVLXVJdSmJxPLez2AncXn1vpS3tpB7ZKdW8M8w0F3JvHOnAhZh5T9cjng5K7jcK9WK26jtsnjCnjVvDQV2jPstDALfQZXshIfhHguY_SFWjCRN_IrDgACT3WfwJq17t_QvnruKClyaAAicGx_kF3QI8md27Yecm_AN1oZB1JsZiobFKgx3cKrAyL7C27dFXEfjvfF0ps')">
+<div class="flex items-center justify-between z-10">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-sm text-label-sm text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+              TELEMETRY: BLR_STATION_SOUTH_04
+            </span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-sm text-label-sm text-primary font-mono">
+              IP: 103.112.24.89
+            </span>
+</div>
+<div class="z-10 bg-surface-container-lowest/85 backdrop-blur-md p-3 rounded-lg flex flex-wrap items-center justify-between gap-2 max-w-xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">cell_tower</span>
+<span class="font-body-sm text-body-sm text-on-surface">Tower ID: KA-BLR-KRM-994</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">speed</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">R-RTT: <strong class="text-secondary font-medium">1.28ms</strong></span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[18px]">shield</span>
+<span class="font-body-sm text-body-sm text-tertiary">Zero DNS Hijack Flag</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Regional Sub-Badges and Emergency Stacks -->
+<div class="xl:col-span-4 flex flex-col gap-space-sm justify-between">
+<div class="p-space-md rounded-xl bg-surface-container/60 backdrop-blur-md flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Primary Dialect Engine</span>
+<span class="material-symbols-outlined text-primary text-[18px]">record_voice_over</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span>ಕನ್ನಡ (Kannada)</span>
+<span class="px-2 py-0.5 rounded-full bg-primary/20 text-primary font-label-sm text-label-sm">Active Dialect</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ASR/TTS Model: IndicWav2Vec-v3 (Latent confidence 98.4%)</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container/60 backdrop-blur-md flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Regional BBPS Utility Stacks</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">account_balance</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-high font-label-md text-label-md text-secondary">BESCOM Power</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-high font-label-md text-label-md text-secondary">BWSSB Hydro</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Live bill payment webhooks authenticated via NPCI BBPS gateway.</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container/60 backdrop-blur-md flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Law Enforcement Precinct</span>
+<span class="material-symbols-outlined text-tertiary text-[18px]">local_police</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface">Bengaluru Cyber Crime CID</div>
+<div class="flex items-center gap-2">
+<span class="text-tertiary font-label-sm text-label-sm font-semibold">1930 Direct Dispatch Channel #04</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SLA &lt; 90s</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Scheduled Banking Languages Grid (13 Dialects) -->
+<section class="flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm px-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">translate</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Indian Scheduled Banking Dialects &amp; TTS Engines</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">13 RBI-approved linguistic channels with instant voice synthesis, phonetic spoofing detection, and regional dialect routing.</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Active Audio Synthesizer:</span>
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary font-label-md text-label-md">IndicTTS Ultra-Low Latency</span>
+</div>
+</div>
+<!-- 13 Language Matrix Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-space-md">
+<!-- 1. English -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">English</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Pan-India Primary / Core RBI</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">ENG-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "Warning: Unverified UPI collect request of ₹14,500 detected from an unlisted merchant."
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 99.9% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 2. Hindi -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">हिन्दी (Hindi)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">North &amp; Central / Delhi Metro</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">HIN-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "चेतावनी: अज्ञात प्रेषक से ₹14,500 का संदिग्ध UPI अनुरोध प्राप्त हुआ है। पिन साझा न करें।"
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 99.4% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 3. Kannada (Active High Priority) -->
+<div class="p-space-md rounded-2xl bg-primary/10 backdrop-blur-xl shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)] flex flex-col justify-between gap-space-sm transition-all relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-24 h-24 rounded-full bg-primary/20 blur-xl pointer-events-none"></div>
+<div class="flex items-start justify-between relative z-10">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface">ಕನ್ನಡ (Kannada)</span>
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase">Karnataka / BLR South (Active Streaming)</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold">STREAMING</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/80 font-body-sm text-body-sm text-on-surface italic relative z-10">
+          "ಎಚ್ಚರಿಕೆ: ಅಪರಿಚಿತ ವ್ಯಾಪಾರಿಯಿಂದ ₹14,500 ಯುಪಿಐ ಸಂಗ್ರಹ ವಿನಂತಿ ಬಂದಿದೆ. ಒಟಿಪಿ ಅಥವಾ ಪಿನ್ ನೀಡಬೇಡಿ."
+        </p>
+<div class="flex items-center justify-between pt-1 relative z-10">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">graphic_eq</span> 18ms Latency Buffer
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-primary text-on-primary shadow-sm hover:scale-105 transition-transform" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 4. Tamil -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">தமிழ் (Tamil)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Tamil Nadu &amp; Puducherry</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">TAM-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "எச்சரிக்கை: அறியப்படாத பயனர் ₹14,500 பெற கோரிக்கை விடுத்துள்ளார். பரிவர்த்தனையை நிராகரிக்கவும்."
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 98.9% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 5. Telugu -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">తెలుగు (Telugu)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Telangana &amp; Andhra Pradesh</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">TEL-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "హెచ్చరిక: గుర్తుతెలియని వ్యాపారి నుండి ₹14,500 అనుమానాస్పద అభ్యర్థన గుర్తించబడింది."
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 99.1% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 6. Marathi -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">मराठी (Marathi)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Maharashtra &amp; Goa Hub</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">MAR-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "सावधान: अज्ञात युझरकडून ₹14,500 चे बनावट UPI पेमेंट रिक्वेस्ट आले आहे. तत्काळ रद्द करा."
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 98.7% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 7. Bengali -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">বাংলা (Bengali)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">West Bengal &amp; Eastern Range</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">BEN-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "সতর্কতা: অজানা মার্চেন্ট থেকে ₹14,500-এর সন্দেহজনক UPI সংগ্রহ অনুরোধ সনাক্ত করা হয়েছে।"
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 99.0% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 8. Gujarati -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">ગુજરાતી (Gujarati)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Gujarat &amp; GIFT City Zone</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">GUJ-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "ચેતવણી: અજાણ્યા સ્ત્રોત તરફથી ₹14,500 ની શંકાસ્પદ રકમ માંગવામાં આવી છે. ટ્રાન્ઝેક્શન નકારો."
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 98.5% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 9. Malayalam -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">മലയാളം (Malayalam)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Kerala &amp; Lakshadweep</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">MAL-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "മുന്നറിയിപ്പ്: അജ്ഞാത വ്യാപാരിയിൽ നിന്നും ₹14,500 യുപിഐ കളക്ഷൻ അഭ്യർത്ഥന കണ്ടെത്തിയിരിക്കുന്നു."
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 98.6% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 10. Punjabi -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">ਪੰਜਾਬੀ (Punjabi)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Punjab &amp; Chandigarh</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">PAN-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "ਚੇਤਾਵਨੀ: ਅਣਪਛਾਤੇ ਉਪਭੋਗਤਾ ਤੋਂ ₹14,500 ਦੀ ਸ਼ੱਕੀ ਭੁਗਤਾਨ ਬੇਨਤੀ ਮਿਲੀ ਹੈ। ਇਸ ਨੂੰ ਰੱਦ ਕਰੋ।"
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 98.2% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 11. Odia -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">ଓଡ଼ିଆ (Odia)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Odisha Corridor</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">ORI-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "ସତର୍କତା: ଅଜ୍ଞାତ ଉପଭୋକ୍ତାଙ୍କ ଠାରୁ ₹14,500 ର ଏକ ସନ୍ଦେହଜନକ UPI ଅନୁରୋଧ ଆସିଛି। ଅଗ୍ରାହ୍ୟ କରନ୍ତୁ।"
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 97.9% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 12. Assamese -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">অসমীয়া (Assamese)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Assam &amp; North-East</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">ASM-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic">
+          "সাৱধানবাণী: অজ্ঞাত ব্যৱহাৰকাৰীৰ পৰা ₹14,500 টকাৰ সন্দেহজনক UPI সংগ্ৰহ অনুৰোধ চিনাক্ত কৰা হৈছে।"
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 97.8% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- 13. Urdu (Spans 2 columns on 4-col layout for visual rhythm) -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-sm hover:bg-surface-container-low/70 transition-all md:col-span-2 xl:col-span-4">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">اردو (Urdu)</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">J&amp;K, Telangana, UP Banking Circles</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">URD-IN</span>
+</div>
+<p class="p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm text-on-surface-variant italic text-right" dir="rtl">
+          "انتباہ: نامعلوم صارف کی جانب سے ₹14,500 کی مشکوک UPI کی وصولی کی درخواست موصول ہوئی ہے۔ فوری مسترد کریں۔"
+        </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 98.4% ASR Accuracy
+          </span>
+<button class="lang-audio-btn p-2 rounded-full bg-surface-container hover:bg-primary/20 text-on-surface hover:text-primary transition-colors" title="Trigger Speech Synthesis" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Microservice Topology & Backend Heartbeat Status -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">hub</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Microservice Topology &amp; Subsystem Heartbeat</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Live telemetry from real-time model daemons, persist vaults, and failover rule execution layers.</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-sm text-label-sm text-secondary">All 4 Subsystems Nominal</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- 1. Gateway_01 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/50 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">router</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Gateway_01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Python Flask 3.0</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm">RUNNING</span>
+</div>
+<div class="space-y-2 p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>ENDPOINT</span>
+<span class="font-mono text-primary font-medium">0.0.0.0:5000</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>SLA Uptime</span>
+<span class="text-secondary font-semibold">99.98%</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Latency P99</span>
+<span class="text-on-surface font-semibold">22ms</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-1">
+<span class="font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[14px]">check_circle</span> Reverse-Proxy: Nginx
+          </span>
+<span class="font-label-sm text-label-sm text-outline">HTTP/2 TLS 1.3</span>
+</div>
+</div>
+<!-- 2. Engine_Infer -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/50 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">neurology</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Engine_Infer</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">ML Singleton</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm">ACTIVE</span>
+</div>
+<div class="space-y-2 p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Core Model</span>
+<span class="text-primary font-medium">Joblib Scikit Ensemble</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Tx Latency</span>
+<span class="text-secondary font-semibold">4.1ms / Tx</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Resident RAM</span>
+<span class="text-on-surface font-semibold">1,842 MB</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-1">
+<span class="font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[14px]">memory</span> XGBoost + IsolationForest
+          </span>
+<span class="font-label-sm text-label-sm text-primary">CUDA Accel</span>
+</div>
+</div>
+<!-- 3. Vault_Persist -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/50 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">database</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Vault_Persist</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Supabase Cloud</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm">SYNCED</span>
+</div>
+<div class="space-y-2 p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Relational Store</span>
+<span class="text-primary font-medium">PostgreSQL 16 + RLS</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Encryption</span>
+<span class="text-secondary font-semibold">256-bit Column Vault</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Deployment</span>
+<span class="text-on-surface font-semibold">Multi-AZ Mumbai</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-1">
+<span class="font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[14px]">lock</span> Zero-Knowledge RLS
+          </span>
+<span class="font-label-sm text-label-sm text-secondary">0 Loss</span>
+</div>
+</div>
+<!-- 4. Offline_Failsafe -->
+<div class="p-space-md rounded-2xl bg-surface-container-low/50 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-tertiary-container/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Offline_Failsafe</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Heuristic Engine</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">STANDBY</span>
+</div>
+<div class="space-y-2 p-2.5 rounded-xl bg-surface-container-lowest/60 font-body-sm text-body-sm">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Designation</span>
+<span class="text-primary font-medium">Deterministic Rule Base</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Vector Signatures</span>
+<span class="text-secondary font-semibold">4,120 UPI Vectors</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Air-gap Status</span>
+<span class="text-on-surface font-semibold">Ready (&lt; 0.2ms)</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-1">
+<span class="font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[14px]">security</span> Fallback Zero-State
+          </span>
+<span class="font-label-sm text-label-sm text-outline">v24.2.1</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Engineering Team & Academic Dossier -->
+<section class="flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm px-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Engineering Directorate &amp; Academic Dossier</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Architects and investigators behind the sovereign anti-fraud telemetry pipeline.</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Security Clearance: LEVEL 4 CERT-IN</span>
+</div>
+</div>
+<!-- 4 Team Dossier Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Satvik Kulkarni -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container-low/70 transition-all relative overflow-hidden group">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-primary-container to-primary flex items-center justify-center text-on-primary-container font-headline-sm font-semibold shadow-[0_0_15px_rgba(6,182,212,0.3)]">
+              SK
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Satvik Kulkarni</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">Lead ML Architect</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Architect of ensemble fraud classifier topologies, gradient boosting inference optimizers, and automated adversarial vector simulation engines.
+          </p>
+</div>
+<div class="pt-space-sm flex flex-col gap-1.5 bg-surface-container-lowest/40 p-2.5 rounded-xl">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Specialty Matrix</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Scikit-Learn • XGBoost • Indic NLP</span>
+</div>
+</div>
+<!-- Sumedha Kulkarni -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container-low/70 transition-all relative overflow-hidden group">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-secondary-container to-secondary flex items-center justify-center text-on-secondary-container font-headline-sm font-semibold shadow-[0_0_15px_rgba(0,165,114,0.3)]">
+              SK
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Sumedha Kulkarni</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Lead Frontend Engineer</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Lead creator of Glassmorphism V5 dashboard telemetry, real-time reactive charting, high-density situational HUD components, and accessibility.
+          </p>
+</div>
+<div class="pt-space-sm flex flex-col gap-1.5 bg-surface-container-lowest/40 p-2.5 rounded-xl">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Specialty Matrix</span>
+<span class="font-body-sm text-body-sm text-primary font-medium">Tailwind CSS • UI/UX Architecture • Glass HUD</span>
+</div>
+</div>
+<!-- Shweta Patil -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container-low/70 transition-all relative overflow-hidden group">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-surface-tint to-primary flex items-center justify-center text-on-primary font-headline-sm font-semibold shadow-[0_0_15px_rgba(76,215,246,0.3)]">
+              SP
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Shweta Patil</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">Backend API Integration</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Oversees Flask REST microservices, asynchronous transaction dispatch pipelines, NPCI 2.0 interface layers, and distributed message queues.
+          </p>
+</div>
+<div class="pt-space-sm flex flex-col gap-1.5 bg-surface-container-lowest/40 p-2.5 rounded-xl">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Specialty Matrix</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Flask 3.0 • REST / gRPC • NPCI 2.0 Stack</span>
+</div>
+</div>
+<!-- Manjunath Halasagi -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low/40 backdrop-blur-xl shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container-low/70 transition-all relative overflow-hidden group">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-surface-variant to-outline flex items-center justify-center text-on-surface font-headline-sm font-semibold shadow-md">
+              MH
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Manjunath Halasagi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Data &amp; Forensic Systems</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Manages secure Supabase persist clusters, forensic ledger validation, automated 1930 incident logging, and regulatory compliance metrics.
+          </p>
+</div>
+<div class="pt-space-sm flex flex-col gap-1.5 bg-surface-container-lowest/40 p-2.5 rounded-xl">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Specialty Matrix</span>
+<span class="font-body-sm text-body-sm text-primary font-medium">Supabase • PostgreSQL RLS • Cyber Forensics</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript for Node Simulation and Speech Playback -->
+<script>
+    (function initGeoDashboard() {
+      // Ensure "Geo & Infra Map" sidebar item has the active state classes
+      const navLinks = document.querySelectorAll('aside nav a');
+      navLinks.forEach(link => {
+        if (link.getAttribute('data-path') === 'system-and-geolocation') {
+          link.className = "flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-headline-sm text-body-md bg-primary-container text-on-primary-container shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)] transition-all";
+        }
+      });
+
+      // Simulation Button Triggers
+      const btnDetect = document.getElementById('btn-detect-gps');
+      const btnMumbai = document.getElementById('btn-sim-mumbai');
+
+      if (btnDetect) {
+        btnDetect.addEventListener('click', () => {
+          btnDetect.innerHTML = '<span class="material-symbols-outlined text-[16px] animate-spin">refresh</span><span>Acquiring Fix...</span>';
+          setTimeout(() => {
+            btnDetect.innerHTML = '<span class="material-symbols-outlined text-[16px]">check_circle</span><span>Bengaluru Locked (12.9716° N)</span>';
+            setTimeout(() => {
+              btnDetect.innerHTML = '<span class="material-symbols-outlined text-[16px]">my_location</span><span>Re-detect Geolocation (HTML5 IP-GPS)</span>';
+            }, 2500);
+          }, 800);
+        });
+      }
+
+      if (btnMumbai) {
+        btnMumbai.addEventListener('click', () => {
+          btnMumbai.innerHTML = '<span class="material-symbols-outlined text-[16px] text-primary">sync</span><span>Rerouting BLR -> BOM...</span>';
+          setTimeout(() => {
+            btnMumbai.innerHTML = '<span class="material-symbols-outlined text-[16px] text-secondary">alt_route</span><span>Mumbai Node Active (19.0760° N)</span>';
+            setTimeout(() => {
+              btnMumbai.innerHTML = '<span class="material-symbols-outlined text-[16px]">shuffle</span><span>Simulate Mumbai Node (TEST_ROUTE)</span>';
+            }, 3000);
+          }, 900);
+        });
+      }
+
+      // Audio transcription synthesizers
+      const audioBtns = document.querySelectorAll('.lang-audio-btn');
+      audioBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          const icon = this.querySelector('.material-symbols-outlined');
+          const original = icon.textContent;
+          icon.textContent = 'record_voice_over';
+          this.classList.add('bg-primary', 'text-on-primary');
+          setTimeout(() => {
+            icon.textContent = original;
+            this.classList.remove('bg-primary', 'text-on-primary');
+          }, 1400);
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full py-space-md relative z-10"><div class="w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg py-3 flex flex-wrap items-center justify-between gap-space-sm"><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant">National Cyber Fraud Helpline: <strong class="text-primary font-semibold">1930</strong> (Integrated API Auto-Dispatch)</span><span class="hidden md:inline font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified_user</span>CERT-In Certified Shield</span></div><div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[14px]">lock</span>256-bit Post-Quantum End-to-End Encryption</span><span>© 2025 FraudShield AI • Gov/Fintech Ops</span></div></div></footer></div></body></html>

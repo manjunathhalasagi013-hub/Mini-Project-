@@ -1,0 +1,367 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    font-family: 'Inter', sans-serif;
+  }
+
+  html.light {
+    background-color: #f9f9ff;
+    color: #111c2c;
+  }
+
+  html.dark {
+    background-color: #101827;
+    color: #f1f5f9;
+  }
+
+  /* Monospaced numerals and metrics */
+  .font-mono,
+  [data-mono] {
+    font-family: 'JetBrains Mono', monospace;
+    font-feature-settings: "tnum" 1;
+  }
+
+  /* Subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: #2c3b50;
+    border-radius: 4px;
+  }
+
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: #3b4d66;
+  }
+
+  .light ::-webkit-scrollbar-thumb {
+    background: #cfdaf1;
+    border-radius: 4px;
+  }
+
+  .light ::-webkit-scrollbar-thumb:hover {
+    background: #b4c7f1;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 20;
+  vertical-align: middle;
+}
+
+@keyframes rowFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.row-enter-animate {
+  animation: rowFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ==========================================================================
+   Page & Sub-Page Entrance Animations (Silky Smooth Micro-Interactions)
+   ========================================================================== */
+@keyframes pageEnterFade {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.995);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes cardPop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 110, 236, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(37, 110, 236, 0);
+  }
+}
+
+@keyframes radarSweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes attackDash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+.page-enter-animate {
+  animation: pageEnterFade 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
+  will-change: transform, opacity;
+}
+
+.slide-right-animate {
+  animation: slideInRight 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+  will-change: transform, opacity;
+}
+
+.card-pop-animate {
+  animation: cardPop 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.pulse-glow-animate {
+  animation: pulseGlow 2.5s infinite;
+}
+
+.radar-sweep-animate {
+  animation: radarSweep 8s linear infinite;
+  transform-origin: center;
+}
+
+.attack-dash-animate {
+  stroke-dasharray: 6 4;
+  animation: attackDash 1.2s linear infinite;
+}
+
+/* Indian FinTech National Tricolor Ribbon */
+.tricolor-stripe {
+  height: 4px;
+  background: linear-gradient(90deg, #FF671F 0%, #FF671F 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #046A38 66.66%, #046A38 100%);
+  width: 100%;
+}
+
+/* In-depth Interactive Login Page Animations */
+@keyframes portalZoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes biometricScan {
+  0%, 100% {
+    transform: translateY(0%);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(100%);
+    opacity: 0.9;
+  }
+}
+
+@keyframes chakraRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.portal-open-animate {
+  animation: portalZoomIn 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.biometric-scan-line {
+  animation: biometricScan 2s ease-in-out infinite;
+}
+
+.chakra-spin-slow {
+  animation: chakraRotate 30s linear infinite;
+}
+
+.tricolor-border-left {
+  border-left: 4px solid #FF671F;
+}
+
+.ashoka-glow {
+  box-shadow: 0 0 15px rgba(6, 3, 141, 0.25);
+}
+
+.dark .ashoka-glow {
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.25);
+}
+
+.rupay-gradient {
+  background: linear-gradient(135deg, #0A2540 0%, #1B3F68 100%);
+}
+
+.saffron-badge {
+  background-color: #FFF0E8;
+  color: #D84E07;
+  border: 1px solid rgba(255, 103, 31, 0.25);
+}
+
+.dark .saffron-badge {
+  background-color: rgba(255, 103, 31, 0.15);
+  color: #FF9457;
+  border-color: rgba(255, 103, 31, 0.35);
+}
+
+.green-badge {
+  background-color: #E8F5EE;
+  color: #046A38;
+  border: 1px solid rgba(4, 106, 56, 0.25);
+}
+
+.dark .green-badge {
+  background-color: rgba(4, 106, 56, 0.15);
+  color: #4ADE80;
+  border-color: rgba(4, 106, 56, 0.35);
+}
+
+/* ==========================================================================
+   React Bits Micro-Animations (GooeyNav, MagicBento, Stepper)
+   ========================================================================== */
+@keyframes gooeyBurst {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--dx, 0px), var(--dy, 0px), 0) scale(0.18);
+  }
+}
+
+.gooey-ember-particle {
+  animation: gooeyBurst 800ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes magicBentoTwinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.35);
+  }
+}
+
+.magic-bento-star {
+  animation: magicBentoTwinkle 3.2s ease-in-out infinite;
+}
+
+@keyframes magicBentoRipple {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 0.75;
+    transform: translate(-50%, -50%);
+  }
+  100% {
+    width: 420px;
+    height: 420px;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.magic-bento-ripple {
+  animation: magicBentoRipple 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes stepperFade {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0px);
+  }
+}
+
+.stepper-fade-enter {
+  animation: stepperFade 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes portalZoomOut {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+}
+
+.portal-close-animate {
+  animation: portalZoomOut 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-flow {
+  stroke-dasharray: 6 4;
+  animation: attackDash 1.2s linear infinite;
+}

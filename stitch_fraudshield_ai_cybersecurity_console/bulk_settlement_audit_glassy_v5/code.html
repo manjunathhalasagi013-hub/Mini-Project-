@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#31353f","surface-tint":"#4cd7f6","inverse-on-surface":"#2c303a","inverse-primary":"#00687a","primary-fixed":"#acedff","error-container":"#93000a","surface-dim":"#0f131c","secondary-container":"#00a572","on-tertiary-fixed":"#40000d","on-background":"#dfe2ef","on-primary-fixed":"#001f26","on-primary-container":"#00424f","tertiary-container":"#ff7f8b","outline":"#869397","surface-container":"#1c1f29","on-surface":"#dfe2ef","on-primary-fixed-variant":"#004e5c","error":"#ffb4ab","on-error-container":"#ffdad6","surface-container-high":"#262a34","primary":"#4cd7f6","on-secondary-fixed-variant":"#005236","tertiary":"#ffb2b7","surface-bright":"#353943","tertiary-fixed":"#ffdadb","secondary":"#4edea3","on-tertiary-container":"#7d0023","on-primary":"#003640","outline-variant":"#3d494c","on-error":"#690005","inverse-surface":"#dfe2ef","on-tertiary-fixed-variant":"#92002a","on-tertiary":"#67001b","tertiary-fixed-dim":"#ffb2b7","on-secondary-container":"#00311f","surface-container-lowest":"#0a0e17","surface-container-highest":"#31353f","on-secondary-fixed":"#002113","surface-container-low":"#181b25","primary-container":"#06b6d4","secondary-fixed":"#6ffbbe","on-surface-variant":"#bcc9cd","background":"#0f131c","surface":"#0f131c","primary-fixed-dim":"#4cd7f6","secondary-fixed-dim":"#4edea3","on-secondary":"#003824"},borderRadius:{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},spacing:{"space-lg":"1.5rem","gutter":"1.5rem","gutter-mobile":"0.75rem","margin":"2rem","space-sm":"0.5rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem"},fontFamily:{"label-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"body-sm":["Inter"],"body-lg":["Inter"],"label-sm":["Space Grotesk"],"display":["Space Grotesk"],"body-md":["Inter"],"display-mobile":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"]},fontSize:{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"display":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"display-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container"><div class="fixed inset-0 pointer-events-none z-0"><img alt="Atmospheric background backdrop" class="w-full h-full object-cover opacity-25 fixed inset-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="absolute inset-0 bg-surface-dim/80 backdrop-blur-3xl"></div><div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div><div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-secondary/10 blur-[120px] pointer-events-none"></div></div><aside class="fixed left-space-md top-space-md bottom-space-md w-64 z-50 flex flex-col justify-between rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)]"><div class="flex flex-col p-space-md"><div class="flex items-center gap-space-sm px-space-xs pb-space-lg mb-space-xs"><img alt="Abstract high-end dark luxury liquid silk and glass caustic background, deep navy, slate cyan and midnight obsidian atmosphere, soft glowing diffused bokeh reflections, clean smooth gradients suitable for ultra premium translucent frosted glass UI backdrop, no text, no icons, cinematic minimal lighting" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">FraudShield</span><span class="px-1.5 py-0.5 rounded-full bg-primary/15 font-label-sm text-label-sm text-primary">AI</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">v5.4 • Enterprise Telemetry</span></div></div><div class="px-space-xs mb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Core Navigation</span></div><nav class="flex flex-col gap-1.5" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)]"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="threat-command-center" href="#"><span class="material-symbols-outlined text-[20px]">security</span><span>Command Center</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="inspection-and-simulation" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Inspection &amp; Sim</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="bulk-settlement-and-audit" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Settlement &amp; Audit</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="model-consensus-and-lab" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>Consensus &amp; Lab</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-and-geolocation" href="#"><span class="material-symbols-outlined text-[20px]">travel_explore</span><span>Geo &amp; Infra Map</span></a></nav></div><div class="flex flex-col p-space-md gap-space-sm"><div class="flex items-center justify-between p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="flex items-center gap-2"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">volume_up</span></button><span class="font-label-sm text-label-sm text-on-surface-variant">KN | HI | EN</span></div><div class="flex items-center gap-1"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">dark_mode</span></button><div class="relative"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">notifications</span></button><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-low"></span></div></div></div><div class="flex items-center gap-space-sm p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-low"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-label-md text-label-md text-on-surface truncate">Analyst-7402</span><span class="font-label-sm text-label-sm text-secondary truncate">CERT-In L4 Clearance</span></div></div></div></aside><div class="pl-[18rem] pr-space-md flex flex-col min-h-screen"><header class="fixed top-space-md left-[18rem] right-space-md h-16 z-40"><div class="h-16 w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/60 backdrop-blur-md"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface">ML Shield Active 99.98%</span><span class="font-label-sm text-label-sm text-on-surface-variant">• NPCI 2.0 &amp; RBI Compliant</span><span class="font-label-sm text-label-sm text-primary">• BLR-04</span></div><div class="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-primary text-[16px]">pin_drop</span><span class="font-label-sm text-label-sm text-on-surface-variant">Karnataka: ಕನ್ನಡ | EN</span></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-secondary text-[16px]">sensors</span><span class="font-label-sm text-label-sm text-on-surface-variant">14:32:08 IST</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-on-surface-variant">DELHI DEF-OPS</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary">18.2ms</span></div><div class="flex items-center gap-2"><button class="px-3 py-1.5 rounded-full bg-surface-bright/40 text-on-surface hover:bg-surface-bright hover:text-on-surface font-label-md text-label-md transition-all flex items-center gap-1.5" type="button"><span class="material-symbols-outlined text-[16px]">sim_card_download</span><span>Export Telemetry</span></button><button class="px-3.5 py-1.5 rounded-full bg-primary/20 text-primary hover:bg-primary/30 hover:text-primary-fixed font-label-md text-label-md transition-all flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.2)]" type="button"><span class="material-symbols-outlined text-[16px]">bolt</span><span>Emergency Sandbox</span></button></div></div></div></header><main class="w-full pt-16 mt-space-md flex-1 relative z-10"><div class="flex flex-col w-full pb-space-xl">
+<!-- Dynamic Atmospheric Glow Underlays -->
+<div class="relative w-full">
+<div class="absolute -top-16 left-1/4 w-[32rem] h-[18rem] bg-primary/10 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="absolute top-48 right-10 w-[28rem] h-[20rem] bg-secondary/10 rounded-full blur-[130px] pointer-events-none"></div>
+<div class="absolute top-[600px] left-10 w-[26rem] h-[16rem] bg-tertiary-container/10 rounded-full blur-[140px] pointer-events-none"></div>
+<!-- Section: Header Context & Operational Metrics -->
+<div class="flex flex-col gap-space-md mb-space-lg">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant">BULK SETTLEMENT &amp; AUDIT • BATCH #NPCI-SETTLE-2025-0814-B4</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high/70 text-primary font-label-sm text-label-sm">FIU-IND T+0 LIVE</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">National Interbank Settlement &amp; Clearing Ledger</h1>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-4 py-2 rounded-full bg-primary/15 hover:bg-primary/25 text-primary font-label-md text-label-md transition-all flex items-center gap-2 shadow-[0_0_16px_rgba(6,182,212,0.25)]" id="sim-run-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Simulate Real-Time Clearing Cycle</span>
+</button>
+<div class="flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-low/70 backdrop-blur-xl text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">sync_alt</span>
+<span>RTGS / NEFT / IMPS v4.9</span>
+</div>
+</div>
+</div>
+<!-- KPI Ribbon Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Total Records -->
+<div class="rounded-xl bg-surface-container-low/60 backdrop-blur-2xl p-space-md shadow-[0_16px_32px_-10px_rgba(0,0,0,0.5)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-primary/10 blur-2xl group-hover:bg-primary/20 transition-all"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Total Ingested Records</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high/60 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">dataset</span>
+</div>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface">1,250</span>
+<span class="font-label-sm text-label-sm text-secondary flex items-center">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> 100% Ingested
+            </span>
+</div>
+<div class="mt-3 w-full bg-surface-container-highest/40 h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-full"></div>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-on-surface-variant">Batch Payload: 48.2 MB • Parsed in 41ms</span>
+</div>
+<!-- Card 2: Settlement Value -->
+<div class="rounded-xl bg-surface-container-low/60 backdrop-blur-2xl p-space-md shadow-[0_16px_32px_-10px_rgba(0,0,0,0.5)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-secondary/10 blur-2xl group-hover:bg-secondary/20 transition-all"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Gross Clearing Volume</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high/60 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">currency_rupee</span>
+</div>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface">₹42.8 Cr</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Interbank Gross</span>
+</div>
+<div class="mt-3 flex items-center gap-1">
+<div class="h-1 rounded-full bg-secondary w-4/5"></div>
+<div class="h-1 rounded-full bg-error-container w-1/5"></div>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-on-surface-variant">Reserve Bank Net Settlement Windows (W4)</span>
+</div>
+<!-- Card 3: Flagged Vectors -->
+<div class="rounded-xl bg-surface-container-low/60 backdrop-blur-2xl p-space-md shadow-[0_16px_32px_-10px_rgba(0,0,0,0.5)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-tertiary-container/15 blur-2xl group-hover:bg-tertiary-container/25 transition-all"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Quarantined Vectors</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high/60 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">drive_file_rename_outline</span>
+</div>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-error">14</span>
+<span class="font-label-sm text-label-sm text-error flex items-center">
+<span class="material-symbols-outlined text-[14px]">warning</span> 1.12% Quarantined
+            </span>
+</div>
+<div class="mt-3 w-full bg-surface-container-highest/40 h-1 rounded-full overflow-hidden">
+<div class="bg-tertiary-container h-full rounded-full w-[14%]"></div>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-on-surface-variant">₹18.45 Lakh held in escrow lockdown</span>
+</div>
+<!-- Card 4: Auto-Clean Rate -->
+<div class="rounded-xl bg-surface-container-low/60 backdrop-blur-2xl p-space-md shadow-[0_16px_32px_-10px_rgba(0,0,0,0.5)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-primary/10 blur-2xl group-hover:bg-primary/20 transition-all"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Auto-Clean Throughput</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high/60 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-secondary">98.88%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Confidence &gt;0.96</span>
+</div>
+<div class="mt-3 w-full bg-surface-container-highest/40 h-1 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full w-[98.88%]"></div>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-on-surface-variant">F1 Harmonic Metric 0.994 • Zero False Positives</span>
+</div>
+</div>
+</div>
+<!-- Section: Batch Ingestion Dropzone & Sovereign Intercept Actions Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-lg">
+<!-- Ingestion Dropzone (7 Cols) -->
+<div class="lg:col-span-7 rounded-2xl bg-surface-container-low/60 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">upload_file</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Batch Ingestion Gateway</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Supported: .CSV, .DAT, .XML (NPCI UPI-ISO 20022)</span>
+</div>
+<!-- Drag and Drop Box with Sleek Dashed Glass Effect -->
+<div class="w-full rounded-xl bg-surface-container-lowest/50 p-space-md flex flex-col items-center justify-center text-center cursor-pointer transition-all hover:bg-surface-container-lowest/80 group" id="dropzone-area">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform mb-3 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
+<span class="material-symbols-outlined text-[24px]">cloud_upload</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Drag &amp; drop NPCI daily clearance ledger or CSV payload</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Automatic ML tokenization, mule account correlation &amp; IFSC routing audit</p>
+<div class="flex items-center gap-space-sm mt-4">
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md hover:brightness-110 transition-all shadow-[0_0_20px_-4px_rgba(6,182,212,0.5)] flex items-center gap-2" id="load-sample-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">database</span>
+<span>Load 15 Realistic Indian Banking Test Records</span>
+</button>
+<span class="font-label-sm text-label-sm text-outline">or browse file</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 mt-4 pt-3">
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[14px]">format_image_left</span> AES-GCM Encrypted
+            </span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Active Batch ID: <span class="text-on-surface font-mono">B4-9921-20250814</span></span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-mono">Last Synchronized: 14:31:52 IST</span>
+</div>
+</div>
+<!-- Sovereign Intercept Actions (5 Cols) -->
+<div class="lg:col-span-5 rounded-2xl bg-surface-container-low/60 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] flex flex-col justify-between relative overflow-hidden">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-container text-[20px]">security_update_warning</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Sovereign Intercept Actions</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-error-container/20 text-error font-label-sm text-label-sm animate-pulse">L4 Active</span>
+</div>
+<div class="space-y-2.5">
+<div class="p-3 rounded-xl bg-surface-container-high/40 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Active Batch Cryptographic Hash</span>
+<span class="font-body-sm text-body-sm font-mono text-primary truncate max-w-[260px]">SHA-256: 7d49e6f3aa19b25c...89cf002</span>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest transition-colors" title="Copy Hash" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/40 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Immediate Escrow Freezes</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-error font-mono">₹18,44,900.00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(4 Transactions)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-error text-[24px]">lock_person</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm mt-4 pt-2">
+<button class="w-full sm:flex-1 px-4 py-2.5 rounded-full bg-error-container/30 hover:bg-error-container/50 text-error font-label-md text-label-md transition-all flex items-center justify-center gap-2 shadow-[0_0_18px_rgba(244,63,94,0.3)]" id="freeze-all-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Freeze All 4 Blocked Accounts</span>
+</button>
+<button class="w-full sm:flex-1 px-4 py-2.5 rounded-full bg-surface-bright/40 hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-all flex items-center justify-center gap-2" id="download-docket-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Official Incident Docket</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section: High-Density Audit Ledger Table Card -->
+<div class="w-full rounded-2xl bg-surface-container-low/60 backdrop-blur-2xl p-space-lg shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] flex flex-col mb-space-lg">
+<!-- Toolbar & Controls -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-md">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">High-Density Transaction Ledger</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm" id="records-counter-badge">15 Filtered Records</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Real-time NPCI sub-clearing mesh audit with algorithmic conviction grading</span>
+</div>
+<!-- Filtering & Search Interface -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Filter Pills -->
+<div class="flex items-center p-1 rounded-full bg-surface-container-highest/40 backdrop-blur-md">
+<button class="filter-pill px-3 py-1.5 rounded-full bg-primary/20 text-primary font-label-sm text-label-sm transition-all" data-status="ALL" type="button">All Records (15)</button>
+<button class="filter-pill px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all" data-status="CLEARED" type="button">Clean (9)</button>
+<button class="filter-pill px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all" data-status="HELD 2FA" type="button">Held / 2FA (2)</button>
+<button class="filter-pill px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all" data-status="BLOCKED" type="button">Blocked (4)</button>
+</div>
+<!-- Quick Search -->
+<div class="relative min-w-[220px]">
+<input class="w-full bg-surface-container-lowest/60 text-on-surface text-body-sm font-body-sm placeholder:text-outline rounded-xl pl-9 pr-3 py-1.5 outline-none focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="ledger-search-input" placeholder="Search UTR, Account, VPA..." type="text"/>
+<span class="material-symbols-outlined text-outline text-[18px] absolute left-2.5 top-2">search</span>
+</div>
+<!-- Refresh -->
+<button class="p-2 rounded-xl bg-surface-container-high/60 text-on-surface-variant hover:text-on-surface transition-colors" id="refresh-table-btn" title="Sync Ledger" type="button">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+</button>
+</div>
+</div>
+<!-- Ledger Table Container -->
+<div class="overflow-x-auto w-full -mx-space-lg px-space-lg">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high/40 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-3 rounded-l-xl">Seq &amp; Timestamp</th>
+<th class="py-3 px-3">UTR Reference</th>
+<th class="py-3 px-3">Origin Bank &amp; A/C</th>
+<th class="py-3 px-3">Beneficiary VPA / A/C</th>
+<th class="py-3 px-3">Amount (INR)</th>
+<th class="py-3 px-3 text-center">ML Risk Score</th>
+<th class="py-3 px-3">Verdict Status</th>
+<th class="py-3 px-3">Forensic SHA-256</th>
+<th class="py-3 px-3 text-right rounded-r-xl">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-white/5 font-body-sm text-body-sm" id="ledger-table-body">
+<!-- Row 1: BLOCKED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="BLOCKED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#001</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:02.110</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-SBI-99214402</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">State Bank of India</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****4910 • SBIN000142</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">quickcash.99@ybl</span>
+<span class="text-error font-label-sm text-label-sm flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">link_off</span> Mule Ring Cluster #08</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-error">
+                ₹4,85,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-error font-mono font-bold">0.98</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-error-container h-full rounded-full w-[98%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container/20 text-error font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                  BLOCKED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="e4b2d19f8a3c...09a">e4b2d19f8a3c...09a</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+<button class="px-2.5 py-1 rounded-lg bg-error-container/20 text-error hover:bg-error-container/30 font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span> 1930 Docket
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 2: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#002</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:05.420</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-HDFC-88219014</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">HDFC Bank Ltd</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****1102 • HDFC0000240</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">infosys.payroll@hdfcbank</span>
+<span class="text-secondary font-label-sm text-label-sm">Verified Enterprise Corporate</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹85,40,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.02</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[2%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="99f1bc4210ee...aa3">99f1bc4210ee...aa3</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 3: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#003</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:09.840</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-ICIC-44910287</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">ICICI Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****7321 • ICIC0000004</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">zomato.settle@icici</span>
+<span class="text-secondary font-label-sm text-label-sm">Merchant Direct Settlement</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹12,30,500.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.05</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[5%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="12a9ef453cdb...781">12a9ef453cdb...781</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 4: BLOCKED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="BLOCKED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#004</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:12.600</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-AXIS-30198421</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Axis Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****9801 • UTIB0000122</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">crypto-pay.arbitrage@okhdfc</span>
+<span class="text-error font-label-sm text-label-sm flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">gavel</span> P2P Crypto Laundering Ring</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-error">
+                ₹6,50,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-error font-mono font-bold">0.96</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-error-container h-full rounded-full w-[96%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container/20 text-error font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                  BLOCKED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="871cda043bbf...22e">871cda043bbf...22e</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+<button class="px-2.5 py-1 rounded-lg bg-error-container/20 text-error hover:bg-error-container/30 font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span> 1930 Docket
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 5: HELD 2FA -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="HELD 2FA">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#005</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:15.930</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-CNRB-77182930</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Canara Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****5543 • CNRB0002100</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">rajesh.kumar992@oksbi</span>
+<span class="text-tertiary font-label-sm text-label-sm flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">location_searching</span> Geolocation Disparity (Dubai IP)</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-tertiary">
+                ₹1,75,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-tertiary font-mono font-bold">0.68</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-tertiary-container h-full rounded-full w-[68%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary/20 text-tertiary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                  HELD 2FA
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="43e9a11b65ca...092">43e9a11b65ca...092</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+<button class="px-2.5 py-1 rounded-lg bg-surface-bright/40 text-on-surface hover:bg-surface-bright font-label-sm text-label-sm" type="button">
+                    Step-Up OTP
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 6: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#006</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:18.100</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-PUNB-10293847</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Punjab National Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****8820 • PUNB0124000</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">delhi.discom.bill@punb</span>
+<span class="text-secondary font-label-sm text-label-sm">State Power Utility BBPS</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹3,40,900.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.01</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[1%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="00f723bba12...e54">00f723bba12...e54</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 7: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#007</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:22.015</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-KOTK-60918234</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Kotak Mahindra Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****3019 • KKBK0000958</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">swiggy.hyperlocal@kotak</span>
+<span class="text-secondary font-label-sm text-label-sm">Verified Fast-Settlement Node</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹18,20,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.03</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[3%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="ba7712cd301...18a">ba7712cd301...18a</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 8: BLOCKED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="BLOCKED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#008</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:26.540</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-INDB-90182736</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">IndusInd Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****6144 • INDB0000001</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">lotto-winnings-claim@okaxis</span>
+<span class="text-error font-label-sm text-label-sm flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">crisis_alert</span> High-Velocity APK Smishing Scheme</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-error">
+                ₹2,99,900.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-error font-mono font-bold">0.99</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-error-container h-full rounded-full w-[99%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container/20 text-error font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                  BLOCKED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="cc8193aa012...55b">cc8193aa012...55b</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+<button class="px-2.5 py-1 rounded-lg bg-error-container/20 text-error hover:bg-error-container/30 font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span> 1930 Docket
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 9: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#009</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:30.120</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-UBIN-44556677</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Union Bank of India</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****2938 • UBIN0538914</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">iocl.refinery.fuel@ubin</span>
+<span class="text-secondary font-label-sm text-label-sm">PSU Wholesale Energy Ledger</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹1,45,00,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.04</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[4%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="ef18902ca43...891">ef18902ca43...891</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 10: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#010</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:33.400</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-SBI-77112233</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">State Bank of India</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****9012 • SBIN0000412</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">tcs.vendorpay@sbi</span>
+<span class="text-secondary font-label-sm text-label-sm">Verified Vendor Clearing</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹34,10,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.02</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[2%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="aa9012bc78...331">aa9012bc78...331</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 11: BLOCKED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="BLOCKED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#011</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:37.890</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-HDFC-99001122</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">HDFC Bank Ltd</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****0019 • HDFC0000008</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">rapidloan.disburse@paytm</span>
+<span class="text-error font-label-sm text-label-sm flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">report</span> Predatory Loan App Blacklist</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-error">
+                ₹4,10,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-error font-mono font-bold">0.97</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-error-container h-full rounded-full w-[97%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container/20 text-error font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                  BLOCKED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="ff441029ab8...01c">ff441029ab8...01c</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+<button class="px-2.5 py-1 rounded-lg bg-error-container/20 text-error hover:bg-error-container/30 font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">assignment_turned_in</span> 1930 Docket
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 12: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#012</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:41.220</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-ICIC-11447788</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">ICICI Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****4391 • ICIC0000007</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">airtel.payments.pool@icici</span>
+<span class="text-secondary font-label-sm text-label-sm">Telecom Settlement Node</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹52,80,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.02</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[2%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="01ba492e88a...442">01ba492e88a...442</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 13: HELD 2FA -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="HELD 2FA">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#013</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:45.600</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-AXIS-99334411</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Axis Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****1928 • UTIB0000214</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">priya.sharma90@icici</span>
+<span class="text-tertiary font-label-sm text-label-sm flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">speed</span> High Frequency Volume Spike (5x velocity)</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-tertiary">
+                ₹8,90,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-tertiary font-mono font-bold">0.61</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-tertiary-container h-full rounded-full w-[61%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary/20 text-tertiary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                  HELD 2FA
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="4920aa1bf82...883">4920aa1bf82...883</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+<button class="px-2.5 py-1 rounded-lg bg-surface-bright/40 text-on-surface hover:bg-surface-bright font-label-sm text-label-sm" type="button">
+                    Step-Up OTP
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 14: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#014</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:49.005</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-CNRB-00228833</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Canara Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****7739 • CNRB0001019</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">flipkart.sellerpool@cnrb</span>
+<span class="text-secondary font-label-sm text-label-sm">E-commerce Marketplace Direct</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹27,50,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.03</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[3%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="990142aa77...199">990142aa77...199</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 15: CLEARED -->
+<tr class="ledger-row hover:bg-surface-container-high/30 transition-colors" data-status="CLEARED">
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-mono text-on-surface font-medium">#015</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">14:31:51.980</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-primary font-medium">UTR-KOTK-33445588</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">Kotak Mahindra Bank</span>
+<span class="font-mono text-on-surface-variant font-label-sm text-label-sm">A/C: ****5512 • KKBK0000109</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-mono">lic.premium.clearing@kotak</span>
+<span class="text-secondary font-label-sm text-label-sm">Insurance Institutional Pool</span>
+</div>
+</td>
+<td class="py-3.5 px-3 font-mono font-semibold text-on-surface">
+                ₹64,25,000.00
+              </td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-mono font-bold">0.01</span>
+<div class="w-14 bg-surface-container-highest/60 h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full w-[1%]"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  CLEARED
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-mono text-on-surface-variant text-[11px] block truncate max-w-[110px]" title="33190288cd...ef0">33190288cd...ef0</span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high/60 text-primary hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">query_stats</span> Telemetry
+                  </button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Bottom Metadata -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mt-4 pt-3 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Ledger Synced with RBI NEFT/RTGS Settlement Window 4</span>
+</div>
+<div class="flex items-center gap-4">
+<span>Showing 15 of 15 records in this active memory partition</span>
+<div class="flex items-center gap-1">
+<button class="px-2 py-1 rounded bg-surface-container-high/60 text-on-surface-variant hover:text-on-surface disabled:opacity-30" disabled="" type="button">Prev</button>
+<span class="px-2 py-1 rounded bg-primary/20 text-primary">1</span>
+<button class="px-2 py-1 rounded bg-surface-container-high/60 text-on-surface-variant hover:text-on-surface disabled:opacity-30" disabled="" type="button">Next</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Institutional Compliance & Audit Trail Dispatch Bar -->
+<div class="w-full rounded-2xl bg-surface-container-low/60 backdrop-blur-2xl p-space-md shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary/15 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">policy</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Institutional Compliance &amp; Audit Trail Dispatch</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Automated regulatory package packaging conforming to PMLA Section 12 &amp; RBI Master Directions 2024</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm w-full md:w-auto justify-end">
+<button class="px-4 py-2 rounded-full bg-surface-bright/40 hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-all flex items-center gap-1.5" id="export-csv-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">file_save</span>
+<span>Export Audit Trail (CSV)</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-bright/40 hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-all flex items-center gap-1.5" id="download-rbi-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Download RBI Regulatory Package</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-primary/20 text-primary hover:bg-primary/30 hover:text-primary-fixed font-label-md text-label-md transition-all flex items-center gap-1.5 shadow-[0_0_16px_rgba(6,182,212,0.3)]" id="dispatch-fiu-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">send</span>
+<span>Direct API Dispatch to FIU-IND</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initSettlementLedger() {
+    // 1. Sidebar Active State Synchronization
+    try {
+      const navLinks = document.querySelectorAll('aside nav a');
+      navLinks.forEach(link => {
+        const path = link.getAttribute('data-path');
+        if (path === 'bulk-settlement-and-audit') {
+          link.className = "flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-headline-sm text-headline-sm bg-primary-container text-on-primary-container shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)] transition-all";
+        } else {
+          link.className = "flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all";
+        }
+      });
+    } catch (e) {
+      console.error(e);
+    }
+
+    // 2. Interactive Ledger Filtering
+    const filterButtons = document.querySelectorAll('.filter-pill');
+    const tableRows = document.querySelectorAll('.ledger-row');
+    const searchInput = document.getElementById('ledger-search-input');
+    const counterBadge = document.getElementById('records-counter-badge');
+
+    let currentFilter = 'ALL';
+    let searchQuery = '';
+
+    function applyFilters() {
+      let visibleCount = 0;
+      tableRows.forEach(row => {
+        const rowStatus = row.getAttribute('data-status');
+        const rowText = row.textContent.toLowerCase();
+        
+        const matchesStatus = (currentFilter === 'ALL' || rowStatus === currentFilter);
+        const matchesSearch = (!searchQuery || rowText.includes(searchQuery));
+
+        if (matchesStatus && matchesSearch) {
+          row.style.display = '';
+          visibleCount++;
+        } else {
+          row.style.display = 'none';
+        }
+      });
+
+      if (counterBadge) {
+        counterBadge.textContent = visibleCount + ' Filtered Records';
+      }
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.className = 'filter-pill px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all';
+        });
+        btn.className = 'filter-pill px-3 py-1.5 rounded-full bg-primary/20 text-primary font-label-sm text-label-sm transition-all';
+        currentFilter = btn.getAttribute('data-status');
+        applyFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value.toLowerCase().trim();
+        applyFilters();
+      });
+    }
+
+    // 3. User Feedback Micro-interactions
+    const freezeBtn = document.getElementById('freeze-all-btn');
+    if (freezeBtn) {
+      freezeBtn.addEventListener('click', () => {
+        freezeBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">verified</span><span>All 4 Accounts Freezed</span>';
+        freezeBtn.className = "w-full sm:flex-1 px-4 py-2.5 rounded-full bg-secondary-container/40 text-secondary font-label-md text-label-md transition-all flex items-center justify-center gap-2";
+        setTimeout(() => {
+          freezeBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">lock</span><span>Freeze All 4 Blocked Accounts</span>';
+          freezeBtn.className = "w-full sm:flex-1 px-4 py-2.5 rounded-full bg-error-container/30 hover:bg-error-container/50 text-error font-label-md text-label-md transition-all flex items-center justify-center gap-2 shadow-[0_0_18px_rgba(244,63,94,0.3)]";
+        }, 3000);
+      });
+    }
+
+    const loadSampleBtn = document.getElementById('load-sample-btn');
+    if (loadSampleBtn) {
+      loadSampleBtn.addEventListener('click', () => {
+        const originalText = loadSampleBtn.innerHTML;
+        loadSampleBtn.innerHTML = '<span class="material-symbols-outlined text-[16px] animate-spin">refresh</span><span>Reloading 15 Test Vectors...</span>';
+        setTimeout(() => {
+          loadSampleBtn.innerHTML = originalText;
+          if (searchInput) searchInput.value = '';
+          searchQuery = '';
+          currentFilter = 'ALL';
+          filterButtons.forEach((b, idx) => {
+            if (idx === 0) {
+              b.className = 'filter-pill px-3 py-1.5 rounded-full bg-primary/20 text-primary font-label-sm text-label-sm transition-all';
+            } else {
+              b.className = 'filter-pill px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all';
+            }
+          });
+          applyFilters();
+        }, 600);
+      });
+    }
+
+    const fiuBtn = document.getElementById('dispatch-fiu-btn');
+    if (fiuBtn) {
+      fiuBtn.addEventListener('click', () => {
+        fiuBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span><span>Dispatched to FIU-IND Gateway</span>';
+        setTimeout(() => {
+          fiuBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">send</span><span>Direct API Dispatch to FIU-IND</span>';
+        }, 2500);
+      });
+    }
+  })();
+</script></main><footer class="w-full py-space-md relative z-10"><div class="w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg py-3 flex flex-wrap items-center justify-between gap-space-sm"><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant">National Cyber Fraud Helpline: <strong class="text-primary font-semibold">1930</strong> (Integrated API Auto-Dispatch)</span><span class="hidden md:inline font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified_user</span>CERT-In Certified Shield</span></div><div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[14px]">lock</span>256-bit Post-Quantum End-to-End Encryption</span><span>© 2025 FraudShield AI • Gov/Fintech Ops</span></div></div></footer></div></body></html>

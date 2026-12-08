@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#31353f","surface-tint":"#4cd7f6","inverse-on-surface":"#2c303a","inverse-primary":"#00687a","primary-fixed":"#acedff","error-container":"#93000a","surface-dim":"#0f131c","secondary-container":"#00a572","on-tertiary-fixed":"#40000d","on-background":"#dfe2ef","on-primary-fixed":"#001f26","on-primary-container":"#00424f","tertiary-container":"#ff7f8b","outline":"#869397","surface-container":"#1c1f29","on-surface":"#dfe2ef","on-primary-fixed-variant":"#004e5c","error":"#ffb4ab","on-error-container":"#ffdad6","surface-container-high":"#262a34","primary":"#4cd7f6","on-secondary-fixed-variant":"#005236","tertiary":"#ffb2b7","surface-bright":"#353943","tertiary-fixed":"#ffdadb","secondary":"#4edea3","on-tertiary-container":"#7d0023","on-primary":"#003640","outline-variant":"#3d494c","on-error":"#690005","inverse-surface":"#dfe2ef","on-tertiary-fixed-variant":"#92002a","on-tertiary":"#67001b","tertiary-fixed-dim":"#ffb2b7","on-secondary-container":"#00311f","surface-container-lowest":"#0a0e17","surface-container-highest":"#31353f","on-secondary-fixed":"#002113","surface-container-low":"#181b25","primary-container":"#06b6d4","secondary-fixed":"#6ffbbe","on-surface-variant":"#bcc9cd","background":"#0f131c","surface":"#0f131c","primary-fixed-dim":"#4cd7f6","secondary-fixed-dim":"#4edea3","on-secondary":"#003824"},borderRadius:{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},spacing:{"space-lg":"1.5rem","gutter":"1.5rem","gutter-mobile":"0.75rem","margin":"2rem","space-sm":"0.5rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem"},fontFamily:{"label-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"body-sm":["Inter"],"body-lg":["Inter"],"label-sm":["Space Grotesk"],"display":["Space Grotesk"],"body-md":["Inter"],"display-mobile":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"]},fontSize:{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"display":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"display-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container"><div class="fixed inset-0 pointer-events-none z-0"><img alt="Atmospheric background backdrop" class="w-full h-full object-cover opacity-25 fixed inset-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="absolute inset-0 bg-surface-dim/80 backdrop-blur-3xl"></div><div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div><div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-secondary/10 blur-[120px] pointer-events-none"></div></div><aside class="fixed left-space-md top-space-md bottom-space-md w-64 z-50 flex flex-col justify-between rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)]"><div class="flex flex-col p-space-md"><div class="flex items-center gap-space-sm px-space-xs pb-space-lg mb-space-xs"><img alt="Abstract high-end dark luxury liquid silk and glass caustic background, deep navy, slate cyan and midnight obsidian atmosphere, soft glowing diffused bokeh reflections, clean smooth gradients suitable for ultra premium translucent frosted glass UI backdrop, no text, no icons, cinematic minimal lighting" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCEHcijNstr5Z1KwXLZMgcgXJfzCBiO7oTdGRxe72bmu0EJilQO8uRhU8M9LysVYVklL5Nyq9xxdsfvK1VCI3sYIamwfNMCBPwt6pBUxQk3qQPv8EFFK5zms4WumQeBdIPQszWVXVTyqnNNc2EMpD96EPwrasDUuwJ2yZJjbW-gxJyabZIvynuktvTRDmTQlA2UZeSm0gsQfr6-cbeYpI2JW4ZsmFQ731jJP5t-hbI"/><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">FraudShield</span><span class="px-1.5 py-0.5 rounded-full bg-primary/15 font-label-sm text-label-sm text-primary">AI</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">v5.4 • Enterprise Telemetry</span></div></div><div class="px-space-xs mb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Core Navigation</span></div><nav class="flex flex-col gap-1.5" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm shadow-[0_0_20px_-4px_rgba(6,182,212,0.35)]"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="threat-command-center" href="#"><span class="material-symbols-outlined text-[20px]">security</span><span>Command Center</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="inspection-and-simulation" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Inspection &amp; Sim</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="bulk-settlement-and-audit" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Settlement &amp; Audit</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="model-consensus-and-lab" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>Consensus &amp; Lab</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-and-geolocation" href="#"><span class="material-symbols-outlined text-[20px]">travel_explore</span><span>Geo &amp; Infra Map</span></a></nav></div><div class="flex flex-col p-space-md gap-space-sm"><div class="flex items-center justify-between p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="flex items-center gap-2"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">volume_up</span></button><span class="font-label-sm text-label-sm text-on-surface-variant">KN | HI | EN</span></div><div class="flex items-center gap-1"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">dark_mode</span></button><div class="relative"><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">notifications</span></button><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-low"></span></div></div></div><div class="flex items-center gap-space-sm p-2 rounded-xl bg-surface-container/40 backdrop-blur-md"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-low"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-label-md text-label-md text-on-surface truncate">Analyst-7402</span><span class="font-label-sm text-label-sm text-secondary truncate">CERT-In L4 Clearance</span></div></div></div></aside><div class="pl-[18rem] pr-space-md flex flex-col min-h-screen"><header class="fixed top-space-md left-[18rem] right-space-md h-16 z-40"><div class="h-16 w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/60 backdrop-blur-md"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface">ML Shield Active 99.98%</span><span class="font-label-sm text-label-sm text-on-surface-variant">• NPCI 2.0 &amp; RBI Compliant</span><span class="font-label-sm text-label-sm text-primary">• BLR-04</span></div><div class="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-primary text-[16px]">pin_drop</span><span class="font-label-sm text-label-sm text-on-surface-variant">Karnataka: ಕನ್ನಡ | EN</span></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/40"><span class="material-symbols-outlined text-secondary text-[16px]">sensors</span><span class="font-label-sm text-label-sm text-on-surface-variant">14:32:08 IST</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-on-surface-variant">DELHI DEF-OPS</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary">18.2ms</span></div><div class="flex items-center gap-2"><button class="px-3 py-1.5 rounded-full bg-surface-bright/40 text-on-surface hover:bg-surface-bright hover:text-on-surface font-label-md text-label-md transition-all flex items-center gap-1.5" type="button"><span class="material-symbols-outlined text-[16px]">sim_card_download</span><span>Export Telemetry</span></button><button class="px-3.5 py-1.5 rounded-full bg-primary/20 text-primary hover:bg-primary/30 hover:text-primary-fixed font-label-md text-label-md transition-all flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.2)]" type="button"><span class="material-symbols-outlined text-[16px]">bolt</span><span>Emergency Sandbox</span></button></div></div></div></header><main class="w-full pt-16 mt-space-md flex-1 relative z-10"><div class="flex flex-col w-full gap-space-lg pb-space-xl">
+<!-- Top Architecture Context Banner -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container/60 backdrop-blur-2xl shadow-xl p-space-lg">
+<!-- Atmospheric liquid caustics accent glow -->
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-primary/10 blur-[100px] pointer-events-none"></div>
+<div class="absolute -left-12 -bottom-12 w-80 h-80 rounded-full bg-secondary/10 blur-[90px] pointer-events-none"></div>
+<div class="relative z-10 flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-2 max-w-4xl">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-bright/50 font-label-sm text-label-sm text-primary tracking-widest uppercase">VANGUARD ML LAB</span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/20 font-label-sm text-label-sm text-secondary tracking-widest uppercase flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+            CONSENSUS ENGINE: SYNCHRONIZED
+          </span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">PCA COV V1-V28</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          Tri-Model Consensus Architecture &amp; Imbalance Optimization
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Calibrated on <strong class="text-on-surface font-semibold">284,807</strong> European &amp; Indian Banking Records with Extreme <span class="text-error font-semibold">0.17% Positive Class Imbalance</span> (492 Infiltrations / 284,315 Legitimate Nodes). Evaluated via Strict Neyman-Pearson Decision Bounds.
+        </p>
+</div>
+<!-- Action Panel & Telemetry Badge -->
+<div class="flex items-center gap-space-sm flex-wrap xl:flex-nowrap shrink-0">
+<div class="flex flex-col px-4 py-2 rounded-xl bg-surface-container-high/60 backdrop-blur-md">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">speed</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Consensus Latency</span>
+</div>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-md text-headline-md text-on-surface font-mono">18.2</span>
+<span class="font-label-sm text-label-sm text-secondary">ms / req</span>
+</div>
+</div>
+<button class="group relative px-5 py-3 rounded-full bg-primary/20 hover:bg-primary/30 text-primary-fixed font-headline-sm text-headline-sm transition-all shadow-[0_0_20px_-4px_rgba(6,182,212,0.4)] flex items-center gap-2" id="retrain-pipeline-btn" type="button">
+<span class="material-symbols-outlined text-[20px] group-hover:rotate-180 transition-transform duration-700">sync</span>
+<span>Retrain Pipeline</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Tri-Model Benchmark Cards Mosaic -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Card 1: Random Forest Ensemble -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container/60 backdrop-blur-2xl shadow-xl p-space-lg flex flex-col justify-between group hover:shadow-[0_0_30px_-5px_rgba(6,182,212,0.3)] transition-all">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary via-primary-container to-transparent"></div>
+<div>
+<div class="flex items-start justify-between gap-2 mb-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Primary Classifier</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-0.5">Random Forest Ensemble</h3>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-primary/15 text-primary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">military_tech</span>
+            Champion
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Production-grade 100-tree bagging ensemble using bootstrap aggregations to stabilize decision boundaries over multi-collinear financial vectors.
+        </p>
+<!-- Metric Grid -->
+<div class="grid grid-cols-2 gap-2 mb-space-md">
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Precision (PPV)</span>
+<span class="font-headline-md text-headline-md text-secondary font-mono">94.8%</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Recall (TPR)</span>
+<span class="font-headline-md text-headline-md text-primary font-mono">82.4%</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">PR-AUC Target</span>
+<span class="font-headline-md text-headline-md text-on-surface font-mono">0.887</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">ROC-AUC Score</span>
+<span class="font-headline-md text-headline-md text-on-surface font-mono">0.978</span>
+</div>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest/30 rounded-xl px-3 py-2">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[15px]">auto_graph</span>
+          Top SHAP Weight
+        </span>
+<span class="font-mono text-primary font-semibold">PCA V14 (+0.384)</span>
+</div>
+</div>
+<!-- Card 2: Logistic Regression -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container/60 backdrop-blur-2xl shadow-xl p-space-lg flex flex-col justify-between group hover:shadow-[0_0_30px_-5px_rgba(78,222,163,0.25)] transition-all">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-secondary via-secondary-container to-transparent"></div>
+<div>
+<div class="flex items-start justify-between gap-2 mb-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">Latency Sentinel</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-0.5">Logistic Regression</h3>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm">
+            L2 Regularized
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Convex linear baseline ensuring low-variance inference failover when cluster latency exceeds standard microsecond thresholds.
+        </p>
+<!-- Metric Grid -->
+<div class="grid grid-cols-2 gap-2 mb-space-md">
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Precision (PPV)</span>
+<span class="font-headline-md text-headline-md text-on-surface font-mono">87.2%</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Recall (TPR)</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant font-mono">61.5%</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">PR-AUC Target</span>
+<span class="font-headline-md text-headline-md text-on-surface font-mono">0.724</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">ROC-AUC Score</span>
+<span class="font-headline-md text-headline-md text-on-surface font-mono">0.962</span>
+</div>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest/30 rounded-xl px-3 py-2">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[15px]">timer</span>
+          Inference Overhead
+        </span>
+<span class="font-mono text-secondary font-semibold">2.1 ms ultra-fast</span>
+</div>
+</div>
+<!-- Card 3: Isolation Forest -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container/60 backdrop-blur-2xl shadow-xl p-space-lg flex flex-col justify-between group hover:shadow-[0_0_30px_-5px_rgba(255,178,183,0.25)] transition-all">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-tertiary via-tertiary-container to-transparent"></div>
+<div>
+<div class="flex items-start justify-between gap-2 mb-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary">Unsupervised Sentinel</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-0.5">Isolation Forest</h3>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary/15 text-tertiary font-label-sm text-label-sm">
+            Zero-Day Guard
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Tree-based anomaly partitioning isolating out-of-distribution fraud vectors without assuming prior categorical taxonomy.
+        </p>
+<!-- Metric Grid -->
+<div class="grid grid-cols-2 gap-2 mb-space-md">
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Contamination Factor</span>
+<span class="font-headline-md text-headline-md text-tertiary font-mono">0.0017</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Zero-Day Detection</span>
+<span class="font-headline-md text-headline-md text-primary font-mono">79.1%</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Average Path Depth</span>
+<span class="font-headline-md text-headline-md text-on-surface font-mono">4.8 lvls</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/50">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Length Ratio (E(h))</span>
+<span class="font-headline-md text-headline-md text-on-surface font-mono">0.28</span>
+</div>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest/30 rounded-xl px-3 py-2">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-tertiary text-[15px]">radar</span>
+          Entropy Metric
+        </span>
+<span class="font-mono text-tertiary font-semibold">Sub-manifold Outlier</span>
+</div>
+</div>
+</div>
+<!-- Visual Analytics & Empirical Validation (Split-pane) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
+<!-- Left: Precision-Recall vs ROC Curve Visualizer -->
+<div class="lg:col-span-7 flex flex-col justify-between rounded-2xl bg-surface-container/60 backdrop-blur-2xl shadow-xl p-space-lg relative overflow-hidden">
+<div>
+<div class="flex items-center justify-between mb-2">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Empirical Validation</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Precision-Recall Curve (PR-AUC) vs. ROC-AUC</h3>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-0.5 bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface">PR-AUC (0.887)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-0.5 bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface">ROC-AUC (0.978)</span>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Contrast demonstrating why ROC-AUC displays an overly optimistic curve on 0.17% skew, while PR-AUC isolates true false discovery impact.
+        </p>
+<!-- Dynamic Inline SVG Dual-Curve Graph -->
+<div class="relative w-full h-72 rounded-xl bg-surface-container-lowest/70 p-4 flex flex-col justify-between">
+<!-- Background Grid Lines -->
+<div class="absolute inset-x-8 inset-y-6 flex flex-col justify-between pointer-events-none opacity-20">
+<div class="w-full h-px bg-on-surface-variant"></div>
+<div class="w-full h-px bg-on-surface-variant"></div>
+<div class="w-full h-px bg-on-surface-variant"></div>
+<div class="w-full h-px bg-on-surface-variant"></div>
+<div class="w-full h-px bg-on-surface-variant"></div>
+</div>
+<svg class="w-full h-full overflow-visible" viewbox="0 0 500 240">
+<defs>
+<lineargradient id="prGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#4cd7f6" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#4cd7f6" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- No-Skill Baseline (y = 0.0017) -->
+<line opacity="0.6" stroke="#869397" stroke-dasharray="4,4" stroke-width="1.5" x1="40" x2="480" y1="215" y2="215"></line>
+<text class="font-mono text-[9px]" fill="#869397" x="350" y="210">No-Skill Base (y = 0.0017)</text>
+<!-- ROC Curve (Secondary - Emerald) -->
+<path d="M 40 215 C 60 50, 110 30, 480 25" fill="none" opacity="0.85" stroke="#4edea3" stroke-width="2.5"></path>
+<!-- PR Curve (Primary - Cyan) with Area Fill -->
+<path d="M 40 30 C 140 32, 280 40, 360 80 C 410 115, 440 180, 480 215 L 480 215 L 40 215 Z" fill="url(#prGradient)"></path>
+<path d="M 40 30 C 140 32, 280 40, 360 80 C 410 115, 440 180, 480 215" fill="none" stroke="#4cd7f6" stroke-width="3"></path>
+<!-- Operational Optimum Threshold Point -->
+<circle class="animate-ping" cx="360" cy="80" fill="#4cd7f6" opacity="0.6" r="5"></circle>
+<circle cx="360" cy="80" fill="#003640" r="4.5" stroke="#4cd7f6" stroke-width="2.5"></circle>
+<!-- Data Tag / Callout -->
+<rect fill="#1c1f29" height="32" opacity="0.95" rx="6" stroke="#4cd7f6" stroke-width="1" width="180" x="250" y="38"></rect>
+<text class="font-headline-sm text-[10px] font-semibold" fill="#dfe2ef" x="258" y="52">Operational Optimum</text>
+<text class="font-mono text-[10px]" fill="#4cd7f6" x="258" y="64">P: 94.8% | R: 82.4% (τ = 0.63)</text>
+</svg>
+<!-- Graph Axis Metadata -->
+<div class="flex justify-between items-center px-6 font-label-sm text-label-sm text-on-surface-variant font-mono">
+<span>Recall (Sensitivity) → 0.0</span>
+<span>0.2</span>
+<span>0.4</span>
+<span>0.6</span>
+<span>0.8</span>
+<span>1.0</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md grid grid-cols-2 md:grid-cols-4 gap-2 pt-space-sm border-t border-surface-bright/20">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Neyman-Pearson Bounds</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-mono">α ≤ 0.0001</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Class Imbalance Skew</span>
+<span class="font-headline-sm text-headline-sm text-error font-mono">1 : 578</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">F1-Score Peak</span>
+<span class="font-headline-sm text-headline-sm text-primary font-mono">0.881</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Calibrated Log-Loss</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-mono">0.0031</span>
+</div>
+</div>
+</div>
+<!-- Right: Confusion Matrix: Neyman-Pearson Empirical Validation -->
+<div class="lg:col-span-5 flex flex-col justify-between rounded-2xl bg-surface-container/60 backdrop-blur-2xl shadow-xl p-space-lg relative overflow-hidden">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Holdout Test Set</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-mono">N = 85,427</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Confusion Matrix: Neyman-Pearson Empirical Validation</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Zero-tolerance false positive ceiling enforced to eliminate friction for 85k+ high-volume legitimate transactions.
+        </p>
+<!-- 2x2 Matrix Container -->
+<div class="grid grid-cols-2 gap-3">
+<!-- True Negative -->
+<div class="p-4 rounded-xl bg-surface-container-high/40 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">True Negative (TN)</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+</div>
+<span class="font-display text-display text-on-surface font-mono tracking-tight">85,273</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary mt-2">Nominal cleared (99.99%)</span>
+</div>
+<!-- False Positive -->
+<div class="p-4 rounded-xl bg-surface-container-high/40 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">False Positive (FP)</span>
+<span class="material-symbols-outlined text-error text-[18px]">warning</span>
+</div>
+<span class="font-display text-display text-error font-mono tracking-tight">6</span>
+</div>
+<span class="font-label-sm text-label-sm text-error mt-2">Friction cost: 0.007%</span>
+</div>
+<!-- False Negative -->
+<div class="p-4 rounded-xl bg-surface-container-high/40 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">False Negative (FN)</span>
+<span class="material-symbols-outlined text-tertiary text-[18px]">error_outline</span>
+</div>
+<span class="font-display text-display text-tertiary font-mono tracking-tight">26</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2">Sub-threshold escapes</span>
+</div>
+<!-- True Positive -->
+<div class="p-4 rounded-xl bg-surface-container-high/40 flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-primary/20 blur-xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-primary uppercase">True Positive (TP)</span>
+<span class="material-symbols-outlined text-primary text-[18px]">shield_with_heart</span>
+</div>
+<span class="font-display text-display text-primary font-mono tracking-tight">122</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-fixed font-semibold mt-2">Interdicted Frauds (82.4%)</span>
+</div>
+</div>
+</div>
+<!-- Financial Capital Preserved Callout -->
+<div class="mt-space-md p-3.5 rounded-xl bg-surface-container-lowest/60 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-secondary/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">currency_rupee</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Validated Capital Protected</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-mono font-semibold">₹1.84 Cr Saved</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Test Partition</span>
+</div>
+</div>
+</div>
+<!-- Academic & Technical Defense Accordion -->
+<div class="rounded-2xl bg-surface-container/60 backdrop-blur-2xl shadow-xl p-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">school</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Academic Rigor &amp; Peer Review</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">Examiner Viva &amp; Methodology Defense</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">RBI &amp; CERT-In Technical Compliance</span>
+</div>
+<!-- Accordion Items -->
+<div class="flex flex-col gap-3" id="viva-accordion">
+<!-- Q1 Item -->
+<div class="rounded-xl bg-surface-container-high/40 overflow-hidden transition-all duration-300">
+<button class="w-full p-space-md flex items-center justify-between text-left hover:bg-surface-bright/20 transition-colors accordion-toggle" data-target="viva-q1" type="button">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-primary/15 text-primary font-mono font-semibold text-label-sm flex items-center justify-center shrink-0">01</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Why is PR-AUC strictly superior to ROC-AUC for credit card fraud detection?</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 transform rotate-180 chevron-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md pt-0 text-on-surface-variant font-body-md text-body-md flex flex-col gap-3" id="viva-q1">
+<p>
+            In fraud datasets characterized by severe skew (here <span class="text-error font-semibold">0.17% positive class</span>), ROC-AUC calculates False Positive Rate as:
+          </p>
+<div class="p-3 rounded-lg bg-surface-container-lowest/60 font-mono text-body-sm text-primary">
+            $$\text{FPR} = \frac{\text{FP}}{\text{FP} + \text{TN}}$$
+          </div>
+<p>
+            Because the denominator includes the gigantic pool of legitimate nominals (<strong class="text-on-surface">284,315 True Negatives</strong>), an influx of hundreds of false alarms barely moves the FPR denominator, yielding a deceptive ROC-AUC score of <span class="text-secondary font-mono">0.978</span>.
+          </p>
+<p>
+            Conversely, <strong class="text-primary font-semibold">Precision-Recall AUC (PR-AUC)</strong> isolates Precision ($\frac{\text{TP}}{\text{TP} + \text{FP}}$) alongside Recall. False Positives directly degrade precision without dilution from TN, reflecting the actual operational burden imposed on human fraud triage teams.
+          </p>
+</div>
+</div>
+<!-- Q2 Item -->
+<div class="rounded-xl bg-surface-container-high/40 overflow-hidden transition-all duration-300">
+<button class="w-full p-space-md flex items-center justify-between text-left hover:bg-surface-bright/20 transition-colors accordion-toggle" data-target="viva-q2" type="button">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-primary/15 text-primary font-mono font-semibold text-label-sm flex items-center justify-center shrink-0">02</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">How does Isolation Forest detect zero-day financial scams without prior training labels?</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md pt-0 text-on-surface-variant font-body-md text-body-md flex flex-col gap-3 hidden" id="viva-q2">
+<p>
+            Unlike distance- or density-based clustering (e.g., LOF, DBSCAN) which scale quadratically $\mathcal{O}(n^2)$, <strong class="text-tertiary">Isolation Forest</strong> exploits two quantitative properties of anomalous transactions:
+          </p>
+<ul class="list-disc pl-5 flex flex-col gap-1.5 text-body-sm">
+<li>They are few in quantity (0.17% of total network vectors).</li>
+<li>They possess attribute values vastly separated from normal cluster hyper-ellipsoids.</li>
+</ul>
+<p>
+            By recursively selecting random feature splits at random split cutoffs, atypical zero-day vectors require substantially fewer recursive partitions to isolate in terminal leaves (average path depth <span class="text-tertiary font-mono">4.8 levels</span> vs. <span class="text-on-surface font-mono">&gt;14 levels</span> for nominal records). Anomaly score $s(x, n) = 2^{-\frac{E(h(x))}{c(n)}}$ trips thresholds independently of labeled supervised priors.
+          </p>
+</div>
+</div>
+<!-- Q3 Item -->
+<div class="rounded-xl bg-surface-container-high/40 overflow-hidden transition-all duration-300">
+<button class="w-full p-space-md flex items-center justify-between text-left hover:bg-surface-bright/20 transition-colors accordion-toggle" data-target="viva-q3" type="button">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-primary/15 text-primary font-mono font-semibold text-label-sm flex items-center justify-center shrink-0">03</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Why is Random Forest preferred over Deep Neural Networks (MLP/Transformer) for tabular fraud data?</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md pt-0 text-on-surface-variant font-body-md text-body-md flex flex-col gap-3 hidden" id="viva-q3">
+<p>
+            While Deep Learning models excel on continuous perceptual manifolds (images, sound, natural language), tabular payment vectors feature un-smoothed categorical boundaries, heterogenous feature distributions, and extreme extreme class imbalance. Tree-based bagging ensembles offer three distinct production advantages:
+          </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-1">
+<div class="p-3 rounded-lg bg-surface-container-lowest/60">
+<span class="font-label-sm text-label-sm text-primary block font-semibold mb-1">Rotational Invariance</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Insensitive to monotonic transformations and independent coordinate scalings of PCA V1-V28 vectors.</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest/60">
+<span class="font-label-sm text-label-sm text-secondary block font-semibold mb-1">SHAP &amp; Interpretability</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Exact TreeSHAP polynomial computation $\mathcal{O}(TLD^2)$ guarantees legally defensible audit explanations under RBI mandates.</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest/60">
+<span class="font-label-sm text-label-sm text-tertiary block font-semibold mb-1">Sub-10ms Inference</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Avoids heavyweight GPU memory overhead, running compiled C++ decision trees in microsecond CPU threads.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Accordion interactivity
+  document.querySelectorAll('.accordion-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const targetId = button.getAttribute('data-target');
+      const target = document.getElementById(targetId);
+      const chevron = button.querySelector('.chevron-icon');
+      
+      if (target.classList.contains('hidden')) {
+        target.classList.remove('hidden');
+        chevron.classList.add('rotate-180');
+      } else {
+        target.classList.add('hidden');
+        chevron.classList.remove('rotate-180');
+      }
+    });
+  });
+
+  // Retrain Pipeline Button Feedback
+  const retrainBtn = document.getElementById('retrain-pipeline-btn');
+  if (retrainBtn) {
+    retrainBtn.addEventListener('click', () => {
+      const originalText = retrainBtn.innerHTML;
+      retrainBtn.innerHTML = `
+        <span class="material-symbols-outlined text-[20px] animate-spin">refresh</span>
+        <span>Re-calibrating PCA V1-V28...</span>
+      `;
+      retrainBtn.classList.add('opacity-80', 'pointer-events-none');
+      
+      setTimeout(() => {
+        retrainBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[20px] text-secondary">check_circle</span>
+          <span class="text-secondary">Ensemble Re-converged</span>
+        `;
+        setTimeout(() => {
+          retrainBtn.innerHTML = originalText;
+          retrainBtn.classList.remove('opacity-80', 'pointer-events-none');
+        }, 2200);
+      }, 1800);
+    });
+  }
+</script></main><footer class="w-full py-space-md relative z-10"><div class="w-full rounded-lg bg-surface-container-low/60 backdrop-blur-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] px-space-lg py-3 flex flex-wrap items-center justify-between gap-space-sm"><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant">National Cyber Fraud Helpline: <strong class="text-primary font-semibold">1930</strong> (Integrated API Auto-Dispatch)</span><span class="hidden md:inline font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified_user</span>CERT-In Certified Shield</span></div><div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[14px]">lock</span>256-bit Post-Quantum End-to-End Encryption</span><span>© 2025 FraudShield AI • Gov/Fintech Ops</span></div></div></footer></div></body></html>
